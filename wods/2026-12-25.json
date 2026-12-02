@@ -1,55 +1,38 @@
 {
   "date": "2026-12-25",
   "block": "Strength · Week 6 of 6 (Concentric)",
-  "title": "Full Body + French Contrast",
-  "warmup": "Foam roll 2 min, then 2 rounds: Walking Lunge × 6/side · Inchworm Shoulder Tap × 5 · Bird Dog × 6/side",
-  "jumps": [
-    [
-      "French Contrast × 4 rounds",
-      "Goblet Squat 3 (heavy, RPE 8) → Lateral Bounds 3/side → DB Jump Squat 5 → Pogo Hops 12",
-      "Rest 10–20 sec between steps, 3:00 between rounds"
-    ],
-    [
-      "Ankle Spring Series",
-      "3 × 22",
-      "Stiff ankles, fast feet"
-    ]
-  ],
+  "title": "Gym Closed · Christmas Day",
+  "warmup": "Optional, at home",
+  "jumps": [],
   "strength": [
     [
-      "Rear Foot Elevated Split Squat",
-      "4 × 3/side, fast up @ RPE 8.5",
-      "Rest 1:30 · no pause this week, drive up hard"
+      "The gym is closed today",
+      "Christmas Day",
+      "Back open Sat Dec 26, 9 AM – 3 PM"
     ],
     [
-      "HK LM Press to Decel",
-      "2 × 6/side",
-      "Press fast, stop it hard"
-    ],
-    [
-      "Cable Row with Extension",
-      "2 × 8/side",
-      "Cable taken? Dumbbell Rows"
-    ],
-    [
-      "Palof Rotation",
-      "2 × 10/side",
-      "Ribs down"
+      "Optional: walk",
+      "30–45 min",
+      "Outside, with the family"
     ]
   ],
   "cond": {
-    "format": "EMOM 15",
-    "subtitle": "5 rounds",
+    "format": "Mobility 10 × 1:00",
+    "subtitle": "5 positions, 2 rounds · 10 sec to switch",
     "timer": {
-      "type": "emom",
-      "minutes": 15
+      "type": "interval",
+      "work": 60,
+      "rest": 10,
+      "rounds": 10
     },
     "items": [
-      "Min 1: 10 Medicine Ball Slams",
-      "Min 2: 5 Pull-Ups",
-      "Min 3: 40 yd Farmer's Carry"
+      "Hip Mobility Flow",
+      "Dynamic Pigeon Isometric (each side)",
+      "90/90 with Thoracic Rotation",
+      "Couch Stretch (each side)",
+      "90/90 Breathing: 5 sec in, 5 sec out"
     ],
-    "scaling": "Band pull-ups or Dumbbell Rows"
+    "scaling": "Go easy. Nose breathing the whole time"
   },
-  "note": "Merry Christmas. Check gym hours before you come in. Last strength week: top doubles. Compare your weight to Nov 16. That's six weeks of work."
+  "note": "Merry Christmas from Bad Batch."
 }

@@ -1,55 +1,38 @@
 {
   "date": "2026-12-31",
   "block": "Power · Week 1 of 3",
-  "title": "Lower Power: Front Squat",
-  "warmup": "Foam roll 2 min, then 2 rounds: KOT Sissy Squat × 8 · Wall Shoulder CAR × 3/side · CL Dead Bug × 6/side",
-  "jumps": [
-    [
-      "French Contrast × 4 rounds",
-      "Front Squat 3 @ RPE 7, fast → Box Jump 5 → DB Jump Squat 5 → Pogo Hops 10",
-      "Power wk 1: lighter bar, every rep max speed · 10–20 sec between steps, 3:00 between rounds · elbows high"
-    ],
-    [
-      "Lateral Pogo Hops",
-      "3 × 20",
-      "Side to side over a line"
-    ],
-    [
-      "Vertical Jump",
-      "4 × 4",
-      "Max height, land soft"
-    ]
-  ],
+  "title": "Gym Closed · New Year's Eve",
+  "warmup": "Optional, at home",
+  "jumps": [],
   "strength": [
     [
-      "Explosive Pull-Up",
-      "4 × 3, fast up",
-      "Band to scale · rest 2:00"
+      "The gym is closed today",
+      "New Year's Eve",
+      "Back open Sat Jan 2, 9 AM – 3 PM"
     ],
     [
-      "Elevated Bird Dog Row",
-      "2 × 6/side, fast up",
-      "Flat back"
-    ],
-    [
-      "Face Pull",
-      "2 × 15",
-      "Cable taken? Band face pull"
+      "Optional: walk",
+      "30–45 min",
+      "Outside, with the family"
     ]
   ],
   "cond": {
-    "format": "AMRAP 8",
-    "subtitle": "Smooth and fast",
+    "format": "Mobility 10 × 1:00",
+    "subtitle": "5 positions, 2 rounds · 10 sec to switch",
     "timer": {
-      "type": "amrap",
-      "minutes": 8
+      "type": "interval",
+      "work": 60,
+      "rest": 10,
+      "rounds": 10
     },
     "items": [
-      "5 Pull-Ups",
-      "8 Medicine Ball Slams",
-      "10 Walking Lunge steps"
+      "Hip Mobility Flow",
+      "Dynamic Pigeon Isometric (each side)",
+      "90/90 with Thoracic Rotation",
+      "Couch Stretch (each side)",
+      "90/90 Breathing: 5 sec in, 5 sec out"
     ],
-    "scaling": "Band pull-ups or Dumbbell Rows"
+    "scaling": "Go easy. Nose breathing the whole time"
   },
-  "note": "New Year's Eve: check gym hours before you come in. Power block starts: lighter heavy step, more jumps. Move the bar fast, then jump."
+  "note": "Happy New Year from Bad Batch."
 }

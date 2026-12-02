@@ -1,49 +1,38 @@
 {
   "date": "2027-01-01",
   "block": "Power · Week 1 of 3",
-  "title": "Full Body Power",
-  "warmup": "Foam roll 2 min, then 2 rounds: Walking Lunge × 6/side · Inchworm Shoulder Tap × 5 · Bird Dog × 6/side",
-  "jumps": [
-    [
-      "French Contrast × 4 rounds",
-      "Goblet Squat 3 (heavy, RPE 7, fast) → Lateral Bounds 3/side → DB Jump Squat 5 → Pogo Hops 10",
-      "Rest 10–20 sec between steps, 3:00 between rounds"
-    ],
-    [
-      "Ankle Spring Series",
-      "3 × 20",
-      "Stiff ankles, fast feet"
-    ]
-  ],
+  "title": "Gym Closed · New Year's Day",
+  "warmup": "Optional, at home",
+  "jumps": [],
   "strength": [
     [
-      "DB Push Press",
-      "5 × 3 @ RPE 7 + 5 MB Chest Pass",
-      "Contrast: press fast, then throw · rest 2:00"
+      "The gym is closed today",
+      "New Year's Day",
+      "Back open Sat Jan 2, 9 AM – 3 PM"
     ],
     [
-      "Windmill MB Throw",
-      "3 × 5/side",
-      "Max intent, full rotation"
-    ],
-    [
-      "Copenhagen Plank",
-      "2 × 30 sec/side",
-      "Short lever (knee) to scale"
+      "Optional: walk",
+      "30–45 min",
+      "Outside, with the family"
     ]
   ],
   "cond": {
-    "format": "EMOM 10",
-    "subtitle": "5 rounds · fast reps",
+    "format": "Mobility 10 × 1:00",
+    "subtitle": "5 positions, 2 rounds · 10 sec to switch",
     "timer": {
-      "type": "emom",
-      "minutes": 10
+      "type": "interval",
+      "work": 60,
+      "rest": 10,
+      "rounds": 10
     },
     "items": [
-      "Min 1: 10 KB Swings",
-      "Min 2: 6 Medicine Ball Slams"
+      "Hip Mobility Flow",
+      "Dynamic Pigeon Isometric (each side)",
+      "90/90 with Thoracic Rotation",
+      "Couch Stretch (each side)",
+      "90/90 Breathing: 5 sec in, 5 sec out"
     ],
-    "scaling": "Lighter bell"
+    "scaling": "Go easy. Nose breathing the whole time"
   },
-  "note": "Happy New Year. Check gym hours before you come in. Power block starts: lighter heavy step, more jumps. Move the bar fast, then jump."
+  "note": "Happy New Year from Bad Batch."
 }

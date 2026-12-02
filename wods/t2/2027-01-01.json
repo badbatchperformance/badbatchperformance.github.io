@@ -1,55 +1,38 @@
 {
   "date": "2027-01-01",
   "block": "Strength · Week 1 of 6 (Eccentric)",
-  "title": "Lower ME: Back Squat",
-  "warmup": "Foam roll 2 min, then 2 rounds: Goblet Squat w/ Heartbeat × 8 · Inchworm Push-Up × 6 · CL Dead Bug × 6/side",
-  "jumps": [
-    [
-      "French Contrast × 4 rounds",
-      "Back Squat 3 · 6-sec lower @ RPE 7 → Hurdle Hops 4 → Trap Bar Jump 4 → Pogo Hops 10",
-      "Eccentric wk 1: 6-second lowering every rep, then drive up · 10–20 sec between steps, 3:00 between rounds · every jump max intent · Use the safety bar · no hurdles? Tuck jumps"
-    ],
-    [
-      "Lateral Bounds",
-      "3 × 6/side",
-      "Stick each landing 1 sec"
-    ],
-    [
-      "Single-Leg Hop",
-      "3 × 5/side",
-      "Small hops, stable knee"
-    ]
-  ],
+  "title": "Gym Closed · New Year's Day",
+  "warmup": "Optional, at home",
+  "jumps": [],
   "strength": [
     [
-      "Hip Thrust",
-      "3 × 8 · 3-sec lower",
-      "Shoulders on the bench"
+      "The gym is closed today",
+      "New Year's Day",
+      "Back open Sat Jan 2, 9 AM – 3 PM"
     ],
     [
-      "Lengthened Ham Iso",
-      "2 × 30 sec/side",
-      "Long hamstring, push the heel down"
-    ],
-    [
-      "Calf Raises / Cool Guy Leans",
-      "3 × 10 · 3-sec lower",
-      "Pause at the top"
+      "Optional: walk",
+      "30–45 min",
+      "Outside, with the family"
     ]
   ],
   "cond": {
-    "format": "6 × :20 / 1:10",
-    "subtitle": "Hard :20",
+    "format": "Mobility 10 × 1:00",
+    "subtitle": "5 positions, 2 rounds · 10 sec to switch",
     "timer": {
       "type": "interval",
-      "work": 20,
-      "rest": 70,
-      "rounds": 6
+      "work": 60,
+      "rest": 10,
+      "rounds": 10
     },
     "items": [
-      "Assault bike or Treadmill Sprint"
+      "Hip Mobility Flow",
+      "Dynamic Pigeon Isometric (each side)",
+      "90/90 with Thoracic Rotation",
+      "Couch Stretch (each side)",
+      "90/90 Breathing: 5 sec in, 5 sec out"
     ],
-    "scaling": "Machines taken? 40-yd sprint"
+    "scaling": "Go easy. Nose breathing the whole time"
   },
-  "note": "Happy New Year. Check gym hours before you come in. Strength block 2 starts: slow 6-second lowering, lighter bar. Expect sore legs. Log your heavy-step weight."
+  "note": "Happy New Year from Bad Batch."
 }

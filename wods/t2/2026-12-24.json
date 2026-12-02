@@ -1,60 +1,38 @@
 {
   "date": "2026-12-24",
   "block": "Power · Week 3 of 3",
-  "title": "Upper Speed + Rotation",
-  "warmup": "Foam roll 2 min, then 2 rounds: Lateral Lunge × 6/side · Eccentric Push-Up with Extension × 5 · Bird Dog × 6/side",
-  "jumps": [
-    [
-      "Windmill MB Throw",
-      "4 × 5/side",
-      "Max intent, full rotation"
-    ],
-    [
-      "Lateral Pogo Hops",
-      "4 × 25",
-      "Side to side over a line"
-    ],
-    [
-      "Vertical Jump",
-      "5 × 4",
-      "Max height, land soft"
-    ],
-    [
-      "Jump Squats",
-      "3 × 6",
-      "Bodyweight, max height"
-    ]
-  ],
+  "title": "Gym Closed · Christmas Eve",
+  "warmup": "Optional, at home",
+  "jumps": [],
   "strength": [
     [
-      "DB Push Press",
-      "5 × 2 @ RPE 8.5 + 5 MB Chest Pass",
-      "Contrast: press fast, then throw · racks are Build's today · rest 2:00"
+      "The gym is closed today",
+      "Christmas Eve",
+      "Back open Sat Dec 26, 9 AM – 3 PM"
     ],
     [
-      "Dumbbell Rows",
-      "3 × 6/side, fast up",
-      "Pause at the hip"
-    ],
-    [
-      "Copenhagen Plank",
-      "2 × 30 sec/side",
-      "Short lever (knee) to scale"
+      "Optional: walk",
+      "30–45 min",
+      "Outside, with the family"
     ]
   ],
   "cond": {
-    "format": "AMRAP 8",
-    "subtitle": "Smooth and fast",
+    "format": "Mobility 10 × 1:00",
+    "subtitle": "5 positions, 2 rounds · 10 sec to switch",
     "timer": {
-      "type": "amrap",
-      "minutes": 8
+      "type": "interval",
+      "work": 60,
+      "rest": 10,
+      "rounds": 10
     },
     "items": [
-      "5 Pull-Ups",
-      "8 Medicine Ball Slams",
-      "10 Walking Lunge steps"
+      "Hip Mobility Flow",
+      "Dynamic Pigeon Isometric (each side)",
+      "90/90 with Thoracic Rotation",
+      "Couch Stretch (each side)",
+      "90/90 Breathing: 5 sec in, 5 sec out"
     ],
-    "scaling": "Band pull-ups or Dumbbell Rows"
+    "scaling": "Go easy. Nose breathing the whole time"
   },
-  "note": "Christmas Eve: check gym hours before you come in. Last power week: one heavy fast rep per round, the most jumps of the block. Strength starts Dec 28."
+  "note": "Merry Christmas from Bad Batch."
 }

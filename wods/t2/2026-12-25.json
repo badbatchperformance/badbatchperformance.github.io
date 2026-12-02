@@ -1,55 +1,38 @@
 {
   "date": "2026-12-25",
   "block": "Power · Week 3 of 3",
-  "title": "Lower Power: Squat",
-  "warmup": "Foam roll 2 min, then 2 rounds: Tri-Planar Ankle × 8/side · Inchworm Walk × 4 · CL Dead Bug × 6/side · A-skip 2 × 20 yd · B-skip 2 × 20 yd",
-  "jumps": [
-    [
-      "French Contrast × 4 rounds",
-      "Back Squat 1 @ RPE 7.5, fast → Hurdle Hops 6 → Trap Bar Jump 5 → Pogo Hops 10",
-      "Power wk 3: one heavy fast rep, then jump · 10–20 sec between steps, 3:00 between rounds · Use the safety bar · no hurdles? Tuck jumps"
-    ],
-    [
-      "Lateral Bounds",
-      "3 × 7/side",
-      "Stick each landing 1 sec"
-    ],
-    [
-      "Single-Leg Hop",
-      "3 × 6/side",
-      "Small hops, stable knee"
-    ]
-  ],
+  "title": "Gym Closed · Christmas Day",
+  "warmup": "Optional, at home",
+  "jumps": [],
   "strength": [
     [
-      "Hip Thrust",
-      "3 × 5, fast up",
-      "Shoulders on the bench, drive hard"
+      "The gym is closed today",
+      "Christmas Day",
+      "Back open Sat Dec 26, 9 AM – 3 PM"
     ],
     [
-      "Dumbbell Reverse Lunge",
-      "2 × 6/leg, fast up",
-      "Drive through the front foot"
-    ],
-    [
-      "Calf Raises / Cool Guy Leans",
-      "3 × 12, fast up",
-      "Pause at the top"
+      "Optional: walk",
+      "30–45 min",
+      "Outside, with the family"
     ]
   ],
   "cond": {
-    "format": "8 × :15 / :45",
-    "subtitle": "All-out 15 sec",
+    "format": "Mobility 10 × 1:00",
+    "subtitle": "5 positions, 2 rounds · 10 sec to switch",
     "timer": {
       "type": "interval",
-      "work": 15,
-      "rest": 45,
-      "rounds": 8
+      "work": 60,
+      "rest": 10,
+      "rounds": 10
     },
     "items": [
-      "Assault bike or Treadmill Sprint"
+      "Hip Mobility Flow",
+      "Dynamic Pigeon Isometric (each side)",
+      "90/90 with Thoracic Rotation",
+      "Couch Stretch (each side)",
+      "90/90 Breathing: 5 sec in, 5 sec out"
     ],
-    "scaling": "Machines taken? 30-yd sprint"
+    "scaling": "Go easy. Nose breathing the whole time"
   },
-  "note": "Merry Christmas. Check gym hours before you come in. Last power week: one heavy fast rep per round, the most jumps of the block. Strength starts Dec 28."
+  "note": "Merry Christmas from Bad Batch."
 }

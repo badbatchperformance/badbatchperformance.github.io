@@ -10,7 +10,7 @@ Athlete (TV 2):
   Dec 21-27  Power wk 3 of 3: heavy step 1 @ RPE 7.5 (~90%), volume down
   Dec 28-Jan 3  Strength wk 1 of 6, Eccentric wk 1: 3 x 6-sec lower @ RPE 7 (~76%)
 Back squats are safety bar squats (Wes, 2026-11-28).
-Holidays (gym closed for PT: Dec 24, 25, 31, Jan 1): written with a holiday note.
+Gym CLOSED Dec 24, 25, 31, Jan 1 (Wes, 2026-12-02): closed card on both TVs; Build's front squat moves to Sat.
 Never overwrites an existing date file.
 Run: python3 program/build_dec14_jan3.py
 """
@@ -348,11 +348,11 @@ def ath_ecc1():
 # Foot contacts per day, Mon–Sat (checked against the jumps above; every day ≥ 80)
 CONTACTS = {
     "Build Conc 1": [173, 132, 172, 154, 158, 123],
-    "Build Conc 2": [179, 138, 178, 160, 158, 128],
-    "Build Power 1": [186, 140, 161, 156, 144, 119],
+    "Build Conc 2": [179, 138, 178, 0, 0, 128],    # Thu/Fri closed; Sat = FS FC 88 + broad 40
+    "Build Power 1": [186, 140, 161, 0, 0, 139],   # Thu/Fri closed; Sat = FS FC 80 + broad 20, sprint-broad 24, hurdle 15
     "Athlete Power 2": [188, 174, 161, 138, 152, 123],
-    "Athlete Power 3": [198, 182, 164, 138, 162, 132],
-    "Athlete Ecc 1": [148, 136, 137, 104, 138, 113],
+    "Athlete Power 3": [198, 182, 164, 0, 0, 132],  # Thu/Fri closed
+    "Athlete Ecc 1": [148, 136, 137, 0, 0, 113],    # Thu/Fri closed
 }
 
 WEEKS = [
@@ -362,21 +362,55 @@ WEEKS = [
 ]
 
 
-def add_holidays(days, start):
+# Wes, 2026-12-02: gym CLOSED Dec 24, 25, 31 and Jan 1 (open gym included).
+CLOSED = {
+    "2026-12-24": ("Christmas Eve", "Sat Dec 26"),
+    "2026-12-25": ("Christmas Day", "Sat Dec 26"),
+    "2026-12-31": ("New Year's Eve", "Sat Jan 2"),
+    "2027-01-01": ("New Year's Day", "Sat Jan 2"),
+}
+# Build loses Thursday's front squat in those weeks, so it moves to Saturday (racks are free on weekends).
+SAT_FS = {"2026-12-26": "2 @ RPE 8.5–9, fast up", "2027-01-02": "3 @ RPE 7, fast"}
+
+
+def closed_day(name, back):
+    return {
+        "title": f"Gym Closed · {name}", "warmup": "Optional, at home", "jumps": [],
+        "strength": [["The gym is closed today", name, f"Back open {back}, 9 AM – 3 PM"],
+                     ["Optional: walk", "30–45 min", "Outside, with the family"]],
+        "cond": {"format": "Mobility 10 × 1:00", "subtitle": "5 positions, 2 rounds · 10 sec to switch",
+                 "timer": {"type": "interval", "work": 60, "rest": 10, "rounds": 10},
+                 "items": ["Hip Mobility Flow", "Dynamic Pigeon Isometric (each side)", "90/90 with Thoracic Rotation",
+                           "Couch Stretch (each side)", "90/90 Breathing: 5 sec in, 5 sec out"],
+                 "scaling": "Go easy. Nose breathing the whole time"},
+        "note": "Merry Christmas from Bad Batch." if "Christmas" in name else "Happy New Year from Bad Batch.",
+    }
+
+
+def add_holidays(days, start, build=False):
     out = []
     for i, d in enumerate(days):
         date = (start + dt.timedelta(days=i)).isoformat()
-        if date in HOLIDAY:
-            d = {**d, "note": HOLIDAY[date] + " " + d["note"]}
+        if date in CLOSED:
+            d = closed_day(*CLOSED[date])
+        elif build and date in SAT_FS:
+            d = {**d, "title": "Saturday: Front Squat + Partner WOD", "warmup": W_FS,
+                 "jumps": [[FC, f"Front Squat {SAT_FS[date]} → Hurdle Hops 5 → DB Jump Squat 5 → Pogo Hops 10"
+                            if date == "2027-01-02" else
+                            f"Front Squat {SAT_FS[date]} → Hurdle Hops 5 → DB Jump Squat 5 → Pogo Hops 12",
+                            "Moved from Thursday (gym closed) · elbows high · no hurdles? Tuck jumps · "
+                            "3:00 between rounds, then the partner WOD"]] +
+                          [j for j in d["jumps"] if j[0] != "Pogo Hops"],
+                 "note": "Front squat moved here from Thursday (gym closed). Then the partner WOD."}
         out.append(d)
     return out
 
 
 if __name__ == "__main__":
     for k, v in CONTACTS.items():
-        assert min(v) >= 80, k
+        assert min(x for x in v if x) >= 80, k
         print(f"{k}: {v} = {sum(v)}")
     for start, bdays, bblock, adays, ablock in WEEKS:
         base.START = start
-        base.write(ROOT / "wods", add_holidays(bdays, start), bblock)
+        base.write(ROOT / "wods", add_holidays(bdays, start, build=True), bblock)
         base.write(ROOT / "wods" / "t2", add_holidays(adays, start), ablock)

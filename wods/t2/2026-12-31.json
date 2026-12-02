@@ -1,54 +1,38 @@
 {
   "date": "2026-12-31",
   "block": "Strength · Week 1 of 6 (Eccentric)",
-  "title": "Upper DE: Push Press + Rotation",
-  "warmup": "Foam roll 2 min, then 2 rounds: Lateral Lunge × 6/side · Eccentric Push-Up with Extension × 5 · Bird Dog × 6/side",
-  "jumps": [
-    [
-      "Windmill MB Throw",
-      "4 × 5/side",
-      "Max intent, full rotation"
-    ],
-    [
-      "Lateral Pogo Hops",
-      "4 × 22",
-      "Side to side over a line"
-    ],
-    [
-      "Vertical Jump",
-      "4 × 4",
-      "Max height, land soft"
-    ]
-  ],
+  "title": "Gym Closed · New Year's Eve",
+  "warmup": "Optional, at home",
+  "jumps": [],
   "strength": [
     [
-      "DB Push Press",
-      "8 × 3 @ RPE 7, max speed",
-      "Dynamic effort: every rep fast · rest 1:00 · racks are Build's"
+      "The gym is closed today",
+      "New Year's Eve",
+      "Back open Sat Jan 2, 9 AM – 3 PM"
     ],
     [
-      "Elevated Bird Dog Row",
-      "3 × 8/side",
-      "Flat back, pull to the hip"
-    ],
-    [
-      "Copenhagen Plank",
-      "2 × 25 sec/side",
-      "Short lever (knee) to scale"
+      "Optional: walk",
+      "30–45 min",
+      "Outside, with the family"
     ]
   ],
   "cond": {
-    "format": "EMOM 10",
-    "subtitle": "5 rounds",
+    "format": "Mobility 10 × 1:00",
+    "subtitle": "5 positions, 2 rounds · 10 sec to switch",
     "timer": {
-      "type": "emom",
-      "minutes": 10
+      "type": "interval",
+      "work": 60,
+      "rest": 10,
+      "rounds": 10
     },
     "items": [
-      "Min 1: 5 Pull-Ups",
-      "Min 2: 8 Medicine Ball Slams"
+      "Hip Mobility Flow",
+      "Dynamic Pigeon Isometric (each side)",
+      "90/90 with Thoracic Rotation",
+      "Couch Stretch (each side)",
+      "90/90 Breathing: 5 sec in, 5 sec out"
     ],
-    "scaling": "Band pull-ups or Dumbbell Rows"
+    "scaling": "Go easy. Nose breathing the whole time"
   },
-  "note": "New Year's Eve: check gym hours before you come in. Strength block 2 starts: slow 6-second lowering, lighter bar. Expect sore legs. Log your heavy-step weight."
+  "note": "Happy New Year from Bad Batch."
 }
