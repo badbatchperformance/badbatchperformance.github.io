@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-24",
+  "block": "Strength · Week 6 of 6 (Concentric)",
+  "title": "Lower ME: Front Squat + Pull",
+  "warmup": "Foam roll 2 min, then 2 rounds: KOT Sissy Squat × 8 · Wall Shoulder CAR × 3/side · CL Dead Bug × 6/side",
+  "jumps": [
+    [
+      "French Contrast × 4 rounds",
+      "Front Squat 2 @ RPE 8.5–9, fast up → Hurdle Hops 5 → DB Jump Squat 5 → Pogo Hops 12",
+      "Concentric wk 2: no tempo, normal lowering, drive up as fast as you can · 10–20 sec between steps, 3:00 between rounds · every jump max intent · elbows high · no hurdles? Tuck jumps"
+    ],
+    [
+      "Lateral Pogo Hops",
+      "3 × 24",
+      "Side to side over a line"
+    ]
+  ],
+  "strength": [
+    [
+      "Pull-Up",
+      "6 × 2, fast up",
+      "Add weight if you can · band or Banded Lat Pulldown to scale · rest 2:00"
+    ],
+    [
+      "Elevated Bird Dog Row",
+      "2 × 8/side",
+      "Flat back, pull to the hip"
+    ],
+    [
+      "Face Pull",
+      "2 × 15",
+      "Cable taken? Band face pull"
+    ]
+  ],
+  "cond": {
+    "format": "7 × :40 / 1:20",
+    "subtitle": "Hard :40, easy 1:20",
+    "timer": {
+      "type": "interval",
+      "work": 40,
+      "rest": 80,
+      "rounds": 7
+    },
+    "items": [
+      "Assault bike or Treadmill Sprint"
+    ],
+    "scaling": "Machines taken? Shuttle sprints, same times"
+  },
+  "note": "Christmas Eve: check gym hours before you come in. Last strength week: top doubles. Compare your weight to Nov 16. That's six weeks of work."
+}

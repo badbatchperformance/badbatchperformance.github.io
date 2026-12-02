@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-14",
+  "block": "Strength · Week 5 of 6 (Concentric)",
+  "title": "Lower ME: Back Squat",
+  "warmup": "Foam roll 2 min, then 2 rounds: Goblet Squat w/ Heartbeat × 8 · Inchworm Push-Up × 6 · CL Dead Bug × 6/side",
+  "jumps": [
+    [
+      "French Contrast × 4 rounds",
+      "Back Squat 3 @ RPE 8, fast up → Box Jump 5 → DB Jump Squat 5 → Pogo Hops 12",
+      "Concentric wk 1: no tempo, normal lowering, drive up as fast as you can · 10–20 sec between steps, 3:00 between rounds · every jump max intent · Use the safety bar"
+    ],
+    [
+      "Pogo Hops",
+      "3 × 20",
+      "Quick off the floor, stiff ankles"
+    ],
+    [
+      "Vertical Jump",
+      "5 × 5",
+      "Max height, land soft"
+    ]
+  ],
+  "strength": [
+    [
+      "Dumbbell Reverse Lunge",
+      "3 × 8/leg @ RPE 8",
+      "Rest 1:30"
+    ],
+    [
+      "Pissing Dog",
+      "3 × 12/side",
+      "Slow, no hip rotation"
+    ],
+    [
+      "KB Side Plank Corkscrew",
+      "3 × 8/side",
+      "Slow"
+    ]
+  ],
+  "cond": {
+    "format": "AMRAP 10",
+    "subtitle": "Max rounds",
+    "timer": {
+      "type": "amrap",
+      "minutes": 10
+    },
+    "items": [
+      "10 KB Goblet Squats",
+      "12/9 cal Assault bike",
+      "8 Inchworm Push-Ups"
+    ],
+    "scaling": "Bike taken? 150m run"
+  },
+  "note": "Concentric wk 1: tempo is gone. Heavier bar, fast up. Log your heavy-step weight."
+}

@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-31",
+  "block": "Power · Week 1 of 3",
+  "title": "Lower Power: Front Squat",
+  "warmup": "Foam roll 2 min, then 2 rounds: KOT Sissy Squat × 8 · Wall Shoulder CAR × 3/side · CL Dead Bug × 6/side",
+  "jumps": [
+    [
+      "French Contrast × 4 rounds",
+      "Front Squat 3 @ RPE 7, fast → Box Jump 5 → DB Jump Squat 5 → Pogo Hops 10",
+      "Power wk 1: lighter bar, every rep max speed · 10–20 sec between steps, 3:00 between rounds · elbows high"
+    ],
+    [
+      "Lateral Pogo Hops",
+      "3 × 20",
+      "Side to side over a line"
+    ],
+    [
+      "Vertical Jump",
+      "4 × 4",
+      "Max height, land soft"
+    ]
+  ],
+  "strength": [
+    [
+      "Explosive Pull-Up",
+      "4 × 3, fast up",
+      "Band to scale · rest 2:00"
+    ],
+    [
+      "Elevated Bird Dog Row",
+      "2 × 6/side, fast up",
+      "Flat back"
+    ],
+    [
+      "Face Pull",
+      "2 × 15",
+      "Cable taken? Band face pull"
+    ]
+  ],
+  "cond": {
+    "format": "AMRAP 8",
+    "subtitle": "Smooth and fast",
+    "timer": {
+      "type": "amrap",
+      "minutes": 8
+    },
+    "items": [
+      "5 Pull-Ups",
+      "8 Medicine Ball Slams",
+      "10 Walking Lunge steps"
+    ],
+    "scaling": "Band pull-ups or Dumbbell Rows"
+  },
+  "note": "New Year's Eve: check gym hours before you come in. Power block starts: lighter heavy step, more jumps. Move the bar fast, then jump."
+}

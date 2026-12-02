@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-29",
+  "block": "Power · Week 1 of 3",
+  "title": "Upper Power: Bench",
+  "warmup": "Foam roll 2 min, then 2 rounds: Lateral Lunge × 6/side · Push-Up to T × 5/side · Bird Dog × 6/side",
+  "jumps": [
+    [
+      "French Contrast × 4 rounds",
+      "Barbell Bench Press 3 @ RPE 7, fast → Plyometric Push-Up 4 → Med Ball Chest Pass 5 → Medicine Ball Slams 5",
+      "Power wk 1: lighter bar, every rep max speed · 10–20 sec between steps, 3:00 between rounds"
+    ],
+    [
+      "Pogo Hops",
+      "4 × 25",
+      "Quick off the floor"
+    ],
+    [
+      "Lateral Pogo Hops",
+      "2 × 20",
+      "Side to side over a line"
+    ]
+  ],
+  "strength": [
+    [
+      "Explosive Pull-Up",
+      "5 × 3, fast up",
+      "Bodyweight, chest to bar if you can · band to scale"
+    ],
+    [
+      "Dumbbell Rows",
+      "2 × 6/side, fast up",
+      "Pull hard, lower slow"
+    ],
+    [
+      "Prone YTW",
+      "2 × 8",
+      "Light, squeeze each position"
+    ]
+  ],
+  "cond": {
+    "format": "8 × :15 / :45",
+    "subtitle": "All-out 15 sec",
+    "timer": {
+      "type": "interval",
+      "work": 15,
+      "rest": 45,
+      "rounds": 8
+    },
+    "items": [
+      "Assault bike or Treadmill Sprint"
+    ],
+    "scaling": "Machines taken? 30-yd sprint"
+  },
+  "note": "Power block starts: lighter heavy step, more jumps. Move the bar fast, then jump."
+}

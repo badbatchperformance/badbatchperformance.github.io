@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-28",
+  "block": "Strength · Week 1 of 6 (Eccentric)",
+  "title": "Lower ME: Trap Bar",
+  "warmup": "Foam roll 2 min, then 2 rounds: Reverse Lunge × 6/side · Hamstring Walkout × 5 · 4 Way Deadbug × 4",
+  "jumps": [
+    [
+      "French Contrast × 4 rounds",
+      "Trap Bar Deadlift 3 · 6-sec lower @ RPE 7 → Broad Jump 4 → Trap Bar Jump 4 → Pogo Hops 10",
+      "Eccentric wk 1: 6-second lowering every rep, then drive up · 10–20 sec between steps, 3:00 between rounds · every jump max intent"
+    ],
+    [
+      "Lateral Bounds",
+      "3 × 6/side",
+      "Stick each landing 1 sec"
+    ],
+    [
+      "Pogo Hops",
+      "2 × 20",
+      "Quick off the floor"
+    ]
+  ],
+  "strength": [
+    [
+      "Eccentric Nordic HC",
+      "2 × 4",
+      "6-sec lowering · band assist OK"
+    ],
+    [
+      "Single-Leg RDL",
+      "2 × 8/side",
+      "3-sec lowering"
+    ],
+    [
+      "TK Palof",
+      "2 × 10/side",
+      "Ribs down"
+    ]
+  ],
+  "cond": {
+    "format": "EMOM 8",
+    "subtitle": "4 rounds",
+    "timer": {
+      "type": "emom",
+      "minutes": 8
+    },
+    "items": [
+      "Min 1: 20 yd Sled Push",
+      "Min 2: 10 KB Swings"
+    ],
+    "scaling": "Sled taken? 20-yd shuttle sprint"
+  },
+  "note": "Strength block 2 starts: slow 6-second lowering, lighter bar. Expect sore legs. Log your heavy-step weight."
+}

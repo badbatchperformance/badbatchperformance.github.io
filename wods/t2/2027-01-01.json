@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-01",
+  "block": "Strength · Week 1 of 6 (Eccentric)",
+  "title": "Lower ME: Back Squat",
+  "warmup": "Foam roll 2 min, then 2 rounds: Goblet Squat w/ Heartbeat × 8 · Inchworm Push-Up × 6 · CL Dead Bug × 6/side",
+  "jumps": [
+    [
+      "French Contrast × 4 rounds",
+      "Back Squat 3 · 6-sec lower @ RPE 7 → Hurdle Hops 4 → Trap Bar Jump 4 → Pogo Hops 10",
+      "Eccentric wk 1: 6-second lowering every rep, then drive up · 10–20 sec between steps, 3:00 between rounds · every jump max intent · Use the safety bar · no hurdles? Tuck jumps"
+    ],
+    [
+      "Lateral Bounds",
+      "3 × 6/side",
+      "Stick each landing 1 sec"
+    ],
+    [
+      "Single-Leg Hop",
+      "3 × 5/side",
+      "Small hops, stable knee"
+    ]
+  ],
+  "strength": [
+    [
+      "Hip Thrust",
+      "3 × 8 · 3-sec lower",
+      "Shoulders on the bench"
+    ],
+    [
+      "Lengthened Ham Iso",
+      "2 × 30 sec/side",
+      "Long hamstring, push the heel down"
+    ],
+    [
+      "Calf Raises / Cool Guy Leans",
+      "3 × 10 · 3-sec lower",
+      "Pause at the top"
+    ]
+  ],
+  "cond": {
+    "format": "6 × :20 / 1:10",
+    "subtitle": "Hard :20",
+    "timer": {
+      "type": "interval",
+      "work": 20,
+      "rest": 70,
+      "rounds": 6
+    },
+    "items": [
+      "Assault bike or Treadmill Sprint"
+    ],
+    "scaling": "Machines taken? 40-yd sprint"
+  },
+  "note": "Happy New Year. Check gym hours before you come in. Strength block 2 starts: slow 6-second lowering, lighter bar. Expect sore legs. Log your heavy-step weight."
+}

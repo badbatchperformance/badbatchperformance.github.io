@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-30",
+  "block": "Power · Week 1 of 3",
+  "title": "Lower Power: Hinge",
+  "warmup": "Foam roll 2 min, then 2 rounds: Reverse Lunge × 6/side · Hamstring Walkout × 5 · 4 Way Deadbug × 4",
+  "jumps": [
+    [
+      "French Contrast × 4 rounds",
+      "Trap Bar Deadlift 3 @ RPE 7, fast → Broad Jump 4 → Trap Bar Jump 5 → Pogo Hops 10",
+      "Power wk 1: lighter bar, every rep max speed · 10–20 sec between steps, 3:00 between rounds · trap bar jump 20–30% of your deadlift"
+    ],
+    [
+      "Single-Leg Hop",
+      "3 × 5/side",
+      "Small hops, stable knee"
+    ],
+    [
+      "Box Drop to Stick",
+      "3 × 5",
+      "Drop, stick, freeze 2 sec"
+    ],
+    [
+      "Pogo Hops",
+      "2 × 20",
+      "Quick off the floor"
+    ]
+  ],
+  "strength": [
+    [
+      "Heavy KB Swings",
+      "4 × 6",
+      "Snap the hips · heaviest bell you can move fast"
+    ],
+    [
+      "Nordic Hamstring Curl",
+      "2 × 5",
+      "Slow lowering · band assist OK"
+    ],
+    [
+      "Waiter's Walk",
+      "2 × 40 yd/side",
+      "Lock the elbow, ribs down"
+    ]
+  ],
+  "cond": {
+    "format": "8 × :10 / :50",
+    "subtitle": "Short sprints, full rest",
+    "timer": {
+      "type": "interval",
+      "work": 10,
+      "rest": 50,
+      "rounds": 8
+    },
+    "items": [
+      "Treadmill Sprint or 20-yd shuttle"
+    ],
+    "scaling": "Treadmill taken? Shuttle sprint"
+  },
+  "note": "Power block starts: lighter heavy step, more jumps. Move the bar fast, then jump."
+}

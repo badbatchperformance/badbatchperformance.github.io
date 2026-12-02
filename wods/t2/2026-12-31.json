@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-31",
+  "block": "Strength · Week 1 of 6 (Eccentric)",
+  "title": "Upper DE: Push Press + Rotation",
+  "warmup": "Foam roll 2 min, then 2 rounds: Lateral Lunge × 6/side · Eccentric Push-Up with Extension × 5 · Bird Dog × 6/side",
+  "jumps": [
+    [
+      "Windmill MB Throw",
+      "4 × 5/side",
+      "Max intent, full rotation"
+    ],
+    [
+      "Lateral Pogo Hops",
+      "4 × 22",
+      "Side to side over a line"
+    ],
+    [
+      "Vertical Jump",
+      "4 × 4",
+      "Max height, land soft"
+    ]
+  ],
+  "strength": [
+    [
+      "DB Push Press",
+      "8 × 3 @ RPE 7, max speed",
+      "Dynamic effort: every rep fast · rest 1:00 · racks are Build's"
+    ],
+    [
+      "Elevated Bird Dog Row",
+      "3 × 8/side",
+      "Flat back, pull to the hip"
+    ],
+    [
+      "Copenhagen Plank",
+      "2 × 25 sec/side",
+      "Short lever (knee) to scale"
+    ]
+  ],
+  "cond": {
+    "format": "EMOM 10",
+    "subtitle": "5 rounds",
+    "timer": {
+      "type": "emom",
+      "minutes": 10
+    },
+    "items": [
+      "Min 1: 5 Pull-Ups",
+      "Min 2: 8 Medicine Ball Slams"
+    ],
+    "scaling": "Band pull-ups or Dumbbell Rows"
+  },
+  "note": "New Year's Eve: check gym hours before you come in. Strength block 2 starts: slow 6-second lowering, lighter bar. Expect sore legs. Log your heavy-step weight."
+}

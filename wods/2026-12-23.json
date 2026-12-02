@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-23",
+  "block": "Strength · Week 6 of 6 (Concentric)",
+  "title": "Lower ME: Trap Bar",
+  "warmup": "Foam roll 2 min, then 2 rounds: Reverse Lunge × 6/side · Hamstring Walkout × 5 · 4 Way Deadbug × 4",
+  "jumps": [
+    [
+      "French Contrast × 4 rounds",
+      "Trap Bar Deadlift 2 @ RPE 8.5–9, fast up → Broad Jump 4 → DB Jump Squat 5 → Pogo Hops 12",
+      "Concentric wk 2: no tempo, normal lowering, drive up as fast as you can · 10–20 sec between steps, 3:00 between rounds · every jump max intent · off the floor again (no deficit), reset every rep"
+    ],
+    [
+      "Lateral Bounds",
+      "3 × 7/side",
+      "Stick each landing 1 sec"
+    ],
+    [
+      "Pogo Hops",
+      "2 × 20",
+      "Quick off the floor"
+    ],
+    [
+      "Box Drop to Stick",
+      "2 × 6",
+      "Drop, stick, freeze 2 sec"
+    ]
+  ],
+  "strength": [
+    [
+      "Hip Thrust",
+      "2 × 6, fast up @ RPE 8",
+      "Back on a plyo box · racks are the Athlete track's"
+    ],
+    [
+      "Nordic Hamstring Curl",
+      "2 × 5",
+      "Slow lowering · band assist OK"
+    ],
+    [
+      "Waiter's Walk",
+      "2 × 40 yd/side",
+      "Heavier than last week"
+    ]
+  ],
+  "cond": {
+    "format": "For time",
+    "subtitle": "5 rounds · cap 12",
+    "timer": {
+      "type": "fortime",
+      "cap": 12
+    },
+    "items": [
+      "200m run",
+      "15 KB Swings",
+      "10 Medicine Ball Slams"
+    ],
+    "scaling": "Lighter bell · run → 12/9 cal bike"
+  },
+  "note": "Last strength week: top doubles. Compare your weight to Nov 16. That's six weeks of work."
+}

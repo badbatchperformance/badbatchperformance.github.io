@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-29",
+  "block": "Strength · Week 1 of 6 (Eccentric)",
+  "title": "Upper ME: DB Bench",
+  "warmup": "Foam roll 2 min, then 2 rounds: Lateral Lunge × 6/side · Eccentric Push-Up with Extension × 5 · Bird Dog × 6/side",
+  "jumps": [
+    [
+      "French Contrast × 4 rounds",
+      "DB Bench Press 4 · 6-sec lower @ RPE 7 → Plyometric Push-Up 4 → Med Ball Chest Pass 5 → Medicine Ball Slams 5",
+      "Eccentric wk 1: 6-sec lowering on the press only · racks are Build's today"
+    ],
+    [
+      "Pogo Hops",
+      "4 × 25",
+      "Quick off the floor"
+    ],
+    [
+      "Ankle Spring Series",
+      "3 × 12",
+      "Stiff ankles"
+    ]
+  ],
+  "strength": [
+    [
+      "Pull-Up",
+      "4 × 4 · 6-sec lower",
+      "Add weight if you can · band to scale · rest 2:00"
+    ],
+    [
+      "Dumbbell Rows",
+      "2 × 8/side · 3-sec lower",
+      "Pause at the hip"
+    ],
+    [
+      "Prone YTW",
+      "2 × 8",
+      "Light, squeeze each position"
+    ]
+  ],
+  "cond": {
+    "format": "AMRAP 8",
+    "subtitle": "Smooth",
+    "timer": {
+      "type": "amrap",
+      "minutes": 8
+    },
+    "items": [
+      "8 Inchworm Push-Ups",
+      "10 KB Swings",
+      "10/8 cal Assault bike"
+    ],
+    "scaling": "Bike taken? 150m run"
+  },
+  "note": "Strength block 2 starts: slow 6-second lowering, lighter bar. Expect sore legs. Log your heavy-step weight."
+}

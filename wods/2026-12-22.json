@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-22",
+  "block": "Strength · Week 6 of 6 (Concentric)",
+  "title": "Upper ME: Bench",
+  "warmup": "Foam roll 2 min, then 2 rounds: Lateral Lunge × 6/side · Push-Up to T × 5/side · Bird Dog × 6/side",
+  "jumps": [
+    [
+      "Pogo Hops",
+      "3 × 32",
+      "Quick off the floor"
+    ],
+    [
+      "Ankle Spring Series",
+      "3 × 14",
+      "Stiff ankles, fast feet"
+    ],
+    [
+      "Plyometric Push-Up",
+      "5 × 5",
+      "Hands leave the floor · knees to scale"
+    ]
+  ],
+  "strength": [
+    [
+      "Barbell Bench Press",
+      "4 × 2 @ RPE 8.5–9, fast up",
+      "Touch the chest, then press as fast as you can · rest 3:00"
+    ],
+    [
+      "Dumbbell Rows",
+      "4 × 6/side, heavier",
+      "Pause at the hip"
+    ],
+    [
+      "Barbell Skull Crushers + Prone YTW",
+      "2 × 8 + 8",
+      "Superset, rest 1:00"
+    ]
+  ],
+  "cond": {
+    "format": "EMOM 15",
+    "subtitle": "5 rounds",
+    "timer": {
+      "type": "emom",
+      "minutes": 15
+    },
+    "items": [
+      "Min 1: 10 DB Push Press",
+      "Min 2: 15 KB Swings",
+      "Min 3: 12/9 cal Assault bike"
+    ],
+    "scaling": "Bike taken? 150m run · lighter DBs"
+  },
+  "note": "Last strength week: top doubles. Compare your weight to Nov 16. That's six weeks of work."
+}

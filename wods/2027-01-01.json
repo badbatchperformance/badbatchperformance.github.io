@@ -1,0 +1,49 @@
+{
+  "date": "2027-01-01",
+  "block": "Power · Week 1 of 3",
+  "title": "Full Body Power",
+  "warmup": "Foam roll 2 min, then 2 rounds: Walking Lunge × 6/side · Inchworm Shoulder Tap × 5 · Bird Dog × 6/side",
+  "jumps": [
+    [
+      "French Contrast × 4 rounds",
+      "Goblet Squat 3 (heavy, RPE 7, fast) → Lateral Bounds 3/side → DB Jump Squat 5 → Pogo Hops 10",
+      "Rest 10–20 sec between steps, 3:00 between rounds"
+    ],
+    [
+      "Ankle Spring Series",
+      "3 × 20",
+      "Stiff ankles, fast feet"
+    ]
+  ],
+  "strength": [
+    [
+      "DB Push Press",
+      "5 × 3 @ RPE 7 + 5 MB Chest Pass",
+      "Contrast: press fast, then throw · rest 2:00"
+    ],
+    [
+      "Windmill MB Throw",
+      "3 × 5/side",
+      "Max intent, full rotation"
+    ],
+    [
+      "Copenhagen Plank",
+      "2 × 30 sec/side",
+      "Short lever (knee) to scale"
+    ]
+  ],
+  "cond": {
+    "format": "EMOM 10",
+    "subtitle": "5 rounds · fast reps",
+    "timer": {
+      "type": "emom",
+      "minutes": 10
+    },
+    "items": [
+      "Min 1: 10 KB Swings",
+      "Min 2: 6 Medicine Ball Slams"
+    ],
+    "scaling": "Lighter bell"
+  },
+  "note": "Happy New Year. Check gym hours before you come in. Power block starts: lighter heavy step, more jumps. Move the bar fast, then jump."
+}
