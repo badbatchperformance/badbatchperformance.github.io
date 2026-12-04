@@ -290,7 +290,7 @@
   const dir = () => (wodTrack() === '1' ? 'wods' : `wods/t${wodTrack()}`);
   if (isTV) document.body.classList.add('tv');
 
-  const BUILD = 'v12-04a'; // shown small on the TVs so we can tell they've picked up the latest version
+  const BUILD = 'v12-04b'; // shown small on the TVs so we can tell they've picked up the latest version
   const pad = n => String(n).padStart(2, '0');
   const ymd = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
   const parseYmd = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
@@ -714,14 +714,26 @@
   }
 
   // Shrink any TV column whose content is taller than the screen allows.
+  // Uses transform: scale (not CSS zoom): zoom behaves differently in newer Chrome (Google TV Streamer) and crushed the text.
   function fitPanels() {
     document.querySelectorAll('.wall .panel').forEach(p => {
-      // Scale an inner wrapper and compare its rendered height with the space the panel has.
       let w = p.querySelector(':scope > .fitwrap');
       if (!w) { w = document.createElement('div'); w.className = 'fitwrap'; while (p.firstChild) w.appendChild(p.firstChild); p.appendChild(w); }
-      const cs = getComputedStyle(p), room = p.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
-      let k = 1; w.style.zoom = 1;
-      while (w.getBoundingClientRect().height > room + 1 && k > 0.5) { k -= 0.03; w.style.zoom = k; }
+      const cs = getComputedStyle(p);
+      const room = p.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+      const inner = p.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+      w.style.zoom = ''; w.style.transform = ''; w.style.width = inner + 'px'; w.style.minHeight = '0';
+      let k = 1;
+      // offsetHeight ignores transforms, so this measures the true layout height at each trial width.
+      for (let i = 0; i < 6; i++) {
+        const h = w.offsetHeight;
+        if (h <= room + 1) break;
+        k = Math.max(0.5, Math.min(k, room / h) - 0.005);
+        w.style.width = (inner / k) + 'px';
+      }
+      const hf = w.offsetHeight; if (hf * k > room + 1) k = Math.max(0.5, room / hf);
+      if (k < 1) { w.style.transformOrigin = 'top left'; w.style.transform = `scale(${k})`; }
+      w.style.minHeight = (room / k) + 'px';
     });
   }
   // Fonts and images arrive after the first layout, so fit now and again shortly after.
