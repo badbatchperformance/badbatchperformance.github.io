@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0b0b0b">
+<title>TV Remote</title>
+<script src="../demos.js"></script>
+<script src="../remote.js"></script>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #0b0b0b; color: #f5f5f5; font: 17px/1.4 system-ui, sans-serif; }
+  main { max-width: 520px; margin: 0 auto; padding: 20px 16px 130px; }
+  img { height: 38px; }
+  h2 { font-size: 17px; margin: 26px 0 10px; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  button, input, select { font: inherit; color: inherit; background: #1b1b1b; border: 2px solid #3a3a3a; border-radius: 12px; padding: 13px 12px; min-height: 52px; width: 100%; }
+  button { font-weight: 650; text-align: left; }
+  button[aria-pressed=true] { border-color: #ed1c24; background: #3a0c0e; }
+  button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+  button small { display: block; font-weight: 400; color: #b5b5b5; font-size: 14px; }
+  .go { background: #d3151d; border-color: #d3151d; text-align: center; }
+  .go:disabled { background: #2a2a2a; border-color: #2a2a2a; color: #8d8d8d; }
+  .pick { margin-top: 10px; } label { display: block; color: #b5b5b5; font-size: 15px; margin-bottom: 4px; }
+  .warn { color: #ffc65c; margin: 14px 0 0; } .warn:empty { display: none; }
+  .bar { position: fixed; inset: auto 0 0; background: #0b0b0b; border-top: 1px solid #3a3a3a; padding: 10px 16px calc(12px + env(safe-area-inset-bottom)); }
+  .bar div { max-width: 520px; margin: 0 auto; } .msg { min-height: 24px; margin: 0 0 8px; font-size: 15px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <img src="../assets/logo.svg" alt="Bad Batch Performance">
+  <form id="lock"><h2><label for="pin" style="color:inherit;font-size:17px">Enter your PIN</label></h2>
+    <input id="pin" inputmode="numeric" autocomplete="off" maxlength="6" type="password"><p><button class="go">Open the remote</button></p><p class="msg" id="lockMsg" role="status"></p></form>
+  <div id="app" hidden>
+    <h2>Which TV?</h2><div class="row" id="tvs"></div>
+    <p><button id="clear" hidden>Go back to the normal schedule</button></p>
+    <h2>What should it show?</h2><div class="row" id="kinds"></div>
+    <div id="people" hidden><h2>Who? Pick up to 3</h2><div class="row" id="names"></div></div>
+    <div id="picks"></div>
+    <h2>For how long?</h2><div class="row" id="durs"></div>
+    <p class="warn" id="warn"></p>
+  </div>
+</main>
+<div class="bar" id="bar" hidden><div><p class="msg" id="msg" role="status"></p><button class="go" id="go">Put it on the TV</button></div></div>
+<script>
+(() => {
+  const $ = id => document.getElementById(id), pad = n => String(n).padStart(2, '0');
+  const ymd = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+  const hm = d => `${pad(d.getHours())}:${pad(d.getMinutes())}`, mins = s => { const [h, m] = s.split(':').map(Number); return h * 60 + m; };
+  const clock = ms => new Date(ms).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
+  const clockHm = s => { const [h, m] = s.split(':').map(Number); return clock(new Date().setHours(h, m, 0, 0)); };
+  const day = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }); };
+  const shift = n => { const d = new Date(); d.setDate(d.getDate() + n); return ymd(d); };
+  const frag = new URLSearchParams(location.hash.slice(1)).get('r');
+  const KINDS = [['client', 'Personal training', 'One to three people'], ['kids', 'Kids class', 'Pick the day'], ['wod1', 'Open gym: Build', 'Today’s workout'], ['wod2', 'Open gym: Athlete', 'Today’s workout']];
+  let S, coach, active = {}, tv = '1', kind = 'client', dur = 60, people = new Map(), kidsDay = '', busy = false;
+
+  if (!frag) { $('lock').innerHTML = '<p>This page needs your private link. Open the full link you were sent.</p>'; return; }
+  $('lock').onsubmit = async e => {
+    e.preventDefault(); $('lockMsg').textContent = 'Checking…';
+    try { S = await BBRemote.unlock(frag, $('pin').value.trim()); } catch (x) { $('lockMsg').textContent = 'That PIN didn’t work. Try again.'; $('pin').value = ''; $('pin').focus(); return; }
+    coach = await BBDemos.decryptFile(S.k, 'coach.enc.json');
+    if (!coach) { $('lockMsg').textContent = 'Couldn’t load the workouts. Check your signal and try again.'; return; }
+    $('lock').hidden = true; $('app').hidden = $('bar').hidden = false;
+    draw(); refresh(); setInterval(refresh, 30000);
+  };
+
+  const live = t => { const c = active[t]; return c && c.kind !== 'clear' && c.until > Date.now() ? c : null; };
+  const label = c => c.kind === 'client' ? c.list.map(x => x.name).join(', ') : c.kind === 'kids' ? 'Kids class' : c.track === '1' ? 'Open gym: Build' : 'Open gym: Athlete';
+  const near = dates => dates.filter(d => d >= shift(-14) && d <= shift(7)).sort();
+  // The workout really planned for today: holiday weeks and make-ups can run another day's session.
+  const planned = n => {
+    const t = ymd(new Date()), hit = n ? (coach.schedule.clients || []).find(c => c.name === n && c.date === t && c.program) : (coach.schedule.kidsClasses || []).find(c => c.date === t && c.session);
+    return hit ? hit.program || hit.session : t;
+  };
+  const best = (dates, n) => dates.includes(planned(n)) ? planned(n) : latest(dates);
+  const latest = dates => dates.includes(ymd(new Date())) ? ymd(new Date()) : dates.filter(d => d < ymd(new Date())).pop() || dates[0];
+  const progs = () => coach.schedule.clientPrograms || {};
+  const roster = () => Object.keys(progs()).filter(n => near(Object.keys(progs()[n])).length).sort();
+
+  // Scheduled slots on this TV between now and the end of the pick.
+  function clashes() {
+    const n = new Date(), d = ymd(n), dow = n.getDay() || 7, a = mins(hm(n)), b = a + dur, sch = coach.schedule;
+    const on = c => (c.date ? c.date === d : (c.days || []).includes(dow) && !(c.skip || []).includes(d)) && mins(c.start) < b && mins(c.end) > a;
+    return { clients: (sch.clients || []).filter(c => (c.tv || '2') === tv && on(c)), kids: tv === '1' ? (sch.kidsClasses || []).filter(on) : [] };
+  }
+  function warning() {
+    const c = clashes(), hit = [];
+    if (kind === 'client') {
+      const extra = c.clients.filter(x => !people.has(x.name));
+      if (people.size + extra.length > 3) hit.push(...extra.slice(Math.max(0, 3 - people.size)));
+      hit.push(...c.kids);
+    } else hit.push(...c.clients, ...c.kids);
+    return hit.length ? `This will cover: ${hit.map(x => `${x.title || x.name} (${clockHm(x.start)})`).join(', ')}.` : '';
+  }
+
+  function buttons(el, items, pressed, tap) {
+    el.replaceChildren(...items.map(([v, a, b]) => {
+      const x = document.createElement('button'); x.type = 'button'; x.textContent = a; x.setAttribute('aria-pressed', pressed(v));
+      if (b) { const s = document.createElement('small'); s.textContent = b; x.append(s); }
+      x.onclick = () => { tap(v); $('msg').textContent = ''; draw(); }; return x;
+    }));
+  }
+  function picker(id, text, dates, titleOf, value, today, change) {
+    const w = document.createElement('div'), l = document.createElement('label'), s = document.createElement('select');
+    w.className = 'pick'; l.textContent = text; l.htmlFor = s.id = id;
+    dates.forEach(d => s.add(new Option(`${d === today ? 'Today' : day(d)}: ${titleOf(d)}`, d, false, d === value)));
+    s.onchange = () => change(s.value); w.append(l, s); return w;
+  }
+  function draw() {
+    buttons($('tvs'), ['1', '2'].map(t => [t, `TV ${t}`, live(t) ? `${label(live(t))} until ${clock(live(t).until)}` : 'Normal schedule']), v => v === tv, v => { tv = v; });
+    $('clear').hidden = !live(tv); $('clear').textContent = `Put TV ${tv} back on the normal schedule`;
+    buttons($('kinds'), KINDS, v => v === kind, v => { kind = v; });
+    $('people').hidden = kind !== 'client';
+    const picks = [];
+    if (kind === 'client') {
+      buttons($('names'), roster().map(n => [n, n]), n => people.has(n), n => { if (people.has(n)) people.delete(n); else if (people.size < 3) people.set(n, best(near(Object.keys(progs()[n])), n)); });
+      let i = 0;
+      for (const [n, v] of people) picks.push(picker('p' + i++, `${n}’s workout`, near(Object.keys(progs()[n])), d => progs()[n][d].title || 'Workout', v, planned(n), x => people.set(n, x)));
+    } else if (kind === 'kids') {
+      const ds = near(Object.keys(coach.kids)); if (!ds.includes(kidsDay)) kidsDay = best(ds) || '';
+      picks.push(picker('kd', 'Which workout', ds, d => `${coach.kids[d].title}, ${coach.kids[d].block}`, kidsDay, planned(), x => { kidsDay = x; }));
+    }
+    $('picks').replaceChildren(...picks);
+    buttons($('durs'), [[60, '1 hour'], [90, '1½ hours'], [120, '2 hours'], [180, '3 hours']], v => v === dur, v => { dur = v; });
+    $('warn').textContent = warning();
+    $('go').textContent = `Put it on TV ${tv}`; $('go').disabled = busy || (kind === 'client' && !people.size) || (kind === 'kids' && !kidsDay);
+  }
+  async function refresh() {
+    if (busy) return;
+    try { const a = await BBRemote.read(S.k); if (busy) return; active = a; } catch (e) { return; }
+    if (!document.activeElement || document.activeElement.tagName !== 'SELECT') draw(); // don't close an open list
+  }
+  async function send(extra, ok) {
+    const at = Date.now(), cmd = { v: 1, tv, at, until: at + dur * 60000, ...extra };
+    busy = true; $('msg').textContent = 'Sending…'; draw();
+    try { await BBRemote.send(S, cmd); active[cmd.tv] = cmd; $('msg').textContent = ok(cmd); }
+    catch (e) { $('msg').textContent = 'That didn’t send. Check your signal and try again.'; }
+    busy = false; draw();
+  }
+  $('go').onclick = () => {
+    const s = new Date(), e = new Date(s.getTime() + dur * 60000);
+    const x = kind === 'client' ? { kind, list: [...people].map(([name, program]) => ({ name, program, start: hm(s), end: hm(e) })) }
+      : kind === 'kids' ? { kind, session: kidsDay } : { kind: 'wod', track: kind.slice(-1) };
+    send(x, c => `Sent. TV ${c.tv} should change in about 10 seconds.`);
+  };
+  $('clear').onclick = () => send({ kind: 'clear' }, c => `Sent. TV ${c.tv} is going back to the normal schedule.`);
+})();
+</script>
+</body>
+</html>
