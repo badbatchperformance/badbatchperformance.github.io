@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-07",
+  "block": "Power · Week 2 of 3",
+  "title": "Lower Power: Front Squat + Pull",
+  "warmup": "Foam roll 2 min, then 2 rounds: KOT Sissy Squat × 8 · Wall Shoulder CAR × 3/side · CL Dead Bug × 6/side",
+  "jumps": [
+    [
+      "French Contrast × 4 rounds",
+      "Front Squat 3 @ RPE 8, fast → Box Jump 5 → DB Jump Squat 5 → Pogo Hops 10",
+      "Power wk 2: heavier bar, still max speed · 10–20 sec between steps, 3:00 between rounds · elbows high"
+    ],
+    [
+      "Lateral Pogo Hops",
+      "3 × 22",
+      "Side to side over a line"
+    ],
+    [
+      "Vertical Jump",
+      "4 × 5",
+      "Max height, land soft"
+    ]
+  ],
+  "strength": [
+    [
+      "Explosive Pull-Up",
+      "5 × 2, light DB",
+      "No DB if reps slow down · band to scale · rest 2:00"
+    ],
+    [
+      "Dumbbell Rows",
+      "2 × 6/side, fast up",
+      "Pull hard, lower slow"
+    ],
+    [
+      "Zottman Curl",
+      "2 × 10",
+      "Slow lowering"
+    ]
+  ],
+  "cond": {
+    "format": "AMRAP 9",
+    "subtitle": "Smooth and fast",
+    "timer": {
+      "type": "amrap",
+      "minutes": 9
+    },
+    "items": [
+      "5 Pull-Ups",
+      "8 Medicine Ball Slams",
+      "10 Walking Lunge steps"
+    ],
+    "scaling": "Band pull-ups or Dumbbell Rows"
+  },
+  "note": "Power wk 2: heavier heavy step, more jumps. If the bar slows down, stop adding weight."
+}

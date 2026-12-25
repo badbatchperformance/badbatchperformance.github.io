@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-05",
+  "block": "Strength · Week 2 of 6 (Eccentric)",
+  "title": "Upper ME: DB Floor Press",
+  "warmup": "Foam roll 2 min, then 2 rounds: Lateral Lunge × 6/side · Eccentric Push-Up with Extension × 5 · Bird Dog × 6/side",
+  "jumps": [
+    [
+      "French Contrast × 4 rounds",
+      "DB Floor Press 4 · 5-sec lower @ RPE 8 → Plyometric Push-Up 4 → Med Ball Chest Pass 5 → Medicine Ball Slams 5",
+      "Eccentric wk 2: elbows touch the floor, pause, press fast · racks are Build's today"
+    ],
+    [
+      "Pogo Hops",
+      "4 × 27",
+      "Quick off the floor"
+    ],
+    [
+      "Ankle Spring Series",
+      "3 × 12",
+      "Stiff ankles"
+    ]
+  ],
+  "strength": [
+    [
+      "Pull-Up",
+      "4 × 4 · 5-sec lower",
+      "Add weight if you can · band to scale · rest 2:00"
+    ],
+    [
+      "Dumbbell Rows",
+      "2 × 8/side · 3-sec lower",
+      "Heavier than last week"
+    ],
+    [
+      "Prone YTW",
+      "2 × 10",
+      "Light, squeeze each position"
+    ]
+  ],
+  "cond": {
+    "format": "AMRAP 10",
+    "subtitle": "Smooth",
+    "timer": {
+      "type": "amrap",
+      "minutes": 10
+    },
+    "items": [
+      "8 Inchworm Push-Ups",
+      "12 KB Swings",
+      "10/8 cal Assault bike"
+    ],
+    "scaling": "Bike taken? 150m run"
+  },
+  "note": "Eccentric wk 2: 5-sec lowering, heavier bar. New main-lift variation today: log it."
+}

@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-09",
+  "block": "Power · Week 2 of 3",
+  "title": "Saturday Partner WOD",
+  "warmup": "Foam roll 2 min, then 2 rounds: Tri-Planar Ankle × 8/side · Inchworm Walk × 4 · CL Dead Bug × 6/side · A-skip 2 × 20 yd · B-skip 2 × 20 yd",
+  "jumps": [
+    [
+      "Pogo Hops",
+      "3 × 22",
+      "Partner counts"
+    ],
+    [
+      "Broad Jump",
+      "6 × 4",
+      "Stick every landing"
+    ],
+    [
+      "Accel Sprint + Repeated Broad Jump",
+      "8 × (1 + 3)",
+      "Sprint 10 yd into 3 broad jumps"
+    ],
+    [
+      "Hurdle Hops",
+      "3 × 6",
+      "No hurdles? Tuck jumps"
+    ]
+  ],
+  "strength": [
+    [
+      "Sled Push",
+      "7 × 20 yd, heavy",
+      "One pushes, one rests · sled taken? 20-yd sprint"
+    ],
+    [
+      "Single-Arm Farmer Walk",
+      "3 × 50 yd/side",
+      "Ribs down"
+    ]
+  ],
+  "cond": {
+    "format": "Partner For Time",
+    "subtitle": "Split reps any way · cap 15",
+    "timer": {
+      "type": "fortime",
+      "cap": 15
+    },
+    "items": [
+      "60 cal Assault bike",
+      "80 KB Swings",
+      "60 Walking Lunge steps",
+      "40 Medicine Ball Slams"
+    ],
+    "scaling": "Bike taken? 800m run, split · lighter bell"
+  },
+  "note": "Partner day. Short, fast, all-out."
+}

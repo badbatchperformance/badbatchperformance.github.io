@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-05",
+  "block": "Power · Week 2 of 3",
+  "title": "Upper Power: Bench",
+  "warmup": "Foam roll 2 min, then 2 rounds: Lateral Lunge × 6/side · Push-Up to T × 5/side · Bird Dog × 6/side",
+  "jumps": [
+    [
+      "French Contrast × 4 rounds",
+      "Barbell Bench Press 3 @ RPE 8, fast → Plyometric Push-Up 4 → Med Ball Chest Pass 5 → Medicine Ball Slams 5",
+      "Power wk 2: heavier bar, still max speed · 10–20 sec between steps, 3:00 between rounds"
+    ],
+    [
+      "Pogo Hops",
+      "4 × 26",
+      "Quick off the floor"
+    ],
+    [
+      "Lateral Pogo Hops",
+      "2 × 22",
+      "Side to side over a line"
+    ]
+  ],
+  "strength": [
+    [
+      "Explosive Pull-Up",
+      "6 × 3, fast up",
+      "Chest to bar if you can · band to scale"
+    ],
+    [
+      "Cable Row with Extension",
+      "2 × 8/side",
+      "Cable taken? Dumbbell Rows"
+    ],
+    [
+      "Face Pull",
+      "2 × 15",
+      "Cable taken? Band face pull"
+    ]
+  ],
+  "cond": {
+    "format": "6 × :20 / 1:40",
+    "subtitle": "All-out :20, full rest",
+    "timer": {
+      "type": "interval",
+      "work": 20,
+      "rest": 100,
+      "rounds": 6
+    },
+    "items": [
+      "Assault bike or Treadmill Sprint"
+    ],
+    "scaling": "Machines taken? 40-yd sprint"
+  },
+  "note": "Power wk 2: heavier heavy step, more jumps. If the bar slows down, stop adding weight."
+}

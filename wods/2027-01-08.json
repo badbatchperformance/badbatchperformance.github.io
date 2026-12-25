@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-08",
+  "block": "Power · Week 2 of 3",
+  "title": "Full Body Power",
+  "warmup": "Foam roll 2 min, then 2 rounds: Walking Lunge × 6/side · Inchworm Shoulder Tap × 5 · Bird Dog × 6/side",
+  "jumps": [
+    [
+      "French Contrast × 4 rounds",
+      "Goblet Squat 3 (heavy, RPE 8, fast) → Lateral Bounds 3/side → DB Jump Squat 5 → Pogo Hops 10",
+      "Rest 10–20 sec between steps, 3:00 between rounds"
+    ],
+    [
+      "Ankle Spring Series",
+      "3 × 22",
+      "Stiff ankles, fast feet"
+    ]
+  ],
+  "strength": [
+    [
+      "DB Push Press",
+      "5 × 3 @ RPE 8 + 5 MB Chest Pass",
+      "Contrast: press fast, then throw · rest 2:00"
+    ],
+    [
+      "MB Pitcher Throw",
+      "3 × 5/side",
+      "Max intent into a wall"
+    ],
+    [
+      "Palof Rotation",
+      "2 × 10/side",
+      "Ribs down"
+    ]
+  ],
+  "cond": {
+    "format": "EMOM 12",
+    "subtitle": "4 rounds · fast reps",
+    "timer": {
+      "type": "emom",
+      "minutes": 12
+    },
+    "items": [
+      "Min 1: 10 KB Swings",
+      "Min 2: 6 Medicine Ball Slams",
+      "Min 3: 10/8 cal Assault bike"
+    ],
+    "scaling": "Bike taken? 150m run · lighter bell"
+  },
+  "note": "Power wk 2: heavier heavy step, more jumps. If the bar slows down, stop adding weight."
+}
