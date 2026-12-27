@@ -184,7 +184,7 @@ def build_power1():
                    ["Hurdle Hops", "3 × 5", "No hurdles? Tuck jumps"]],
          "strength": [["Sled Push", "6 × 20 yd, heavy", "One partner pushes, one rests · sled taken? 20-yd sprint"],
                       ["Single-Arm Farmer Walk", "3 × 50 yd/side", "Ribs down"]],
-         "cond": amrap(15, "You go, I go", ["A: 10 cal Assault bike", "B: 10 KB Swings + 5 Burpees", "Switch when A is done"],
+         "cond": amrap(15, "You go, I go", ["A: 10 cal Assault bike", "B: 10 KB Swings + 5 Medicine Ball Slams", "Switch when A is done"],
                        "Bike taken? 150m run", label="Partner AMRAP 15"),
          "note": "Partner day. Short, fast, all-out."},
         SUNDAY,

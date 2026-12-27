@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-15",
+  "block": "Strength · Week 3 of 6 (Isometric)",
+  "title": "Lower ME: Back Squat",
+  "warmup": "Foam roll 2 min, then 2 rounds: Goblet Squat w/ Heartbeat × 8 · Inchworm Push-Up × 6 · CL Dead Bug × 6/side",
+  "jumps": [
+    [
+      "French Contrast × 4 rounds",
+      "Back Squat 3 · 3-sec pause @ RPE 8 → Hurdle Hops 4 → Trap Bar Jump 4 → Pogo Hops 10",
+      "Isometric wk 1: 3-second dead stop, no bounce, then explode · 10–20 sec between steps, 3:00 between rounds · every jump max intent · Use the safety bar · pause in the hole · no hurdles? Tuck jumps"
+    ],
+    [
+      "Lateral Bounds",
+      "3 × 7/side",
+      "Stick each landing 1 sec"
+    ],
+    [
+      "Single-Leg Hop",
+      "3 × 6/side",
+      "Small hops, stable knee"
+    ]
+  ],
+  "strength": [
+    [
+      "Hip Thrust",
+      "3 × 8 · 3-sec hold",
+      "Shoulders on the bench"
+    ],
+    [
+      "Copenhagen Plank",
+      "3 × 25 sec/side",
+      "Short lever (knee) to scale"
+    ],
+    [
+      "Calf Raises / Cool Guy Leans",
+      "3 × 10 · 3-sec hold up top",
+      "Lower slowly"
+    ]
+  ],
+  "cond": {
+    "format": "8 × :20 / 1:10",
+    "subtitle": "Hard :20",
+    "timer": {
+      "type": "interval",
+      "work": 20,
+      "rest": 70,
+      "rounds": 8
+    },
+    "items": [
+      "Assault bike or Treadmill Sprint"
+    ],
+    "scaling": "Machines taken? 40-yd sprint"
+  },
+  "note": "Isometric wk 1: the slow lowering is done. Stop dead for 3 seconds, stay tight, then drive."
+}

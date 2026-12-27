@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-14",
+  "block": "Power · Week 3 of 3",
+  "title": "Lower Power: Front Squat + Pull",
+  "warmup": "Foam roll 2 min, then 2 rounds: KOT Sissy Squat × 8 · Wall Shoulder CAR × 3/side · CL Dead Bug × 6/side",
+  "jumps": [
+    [
+      "French Contrast × 4 rounds",
+      "Front Squat 1 @ RPE 7.5, fast → Box Jump 5 → DB Jump Squat 5 → Pogo Hops 10",
+      "Power wk 3: one heavy fast rep, then jump · 10–20 sec between steps, 3:00 between rounds · elbows high"
+    ],
+    [
+      "Lateral Pogo Hops",
+      "3 × 18",
+      "Side to side over a line"
+    ],
+    [
+      "Vertical Jump",
+      "4 × 4",
+      "Mark your best and beat it"
+    ]
+  ],
+  "strength": [
+    [
+      "Explosive Pull-Up",
+      "4 × 2, light DB",
+      "No DB if reps slow down · band to scale · rest 2:00"
+    ],
+    [
+      "Dumbbell Rows",
+      "2 × 5/side, fast up",
+      "Pull hard, lower slow"
+    ],
+    [
+      "Zottman Curl",
+      "2 × 8, heavier",
+      "Slow lowering"
+    ]
+  ],
+  "cond": {
+    "format": "AMRAP 7",
+    "subtitle": "Smooth and fast",
+    "timer": {
+      "type": "amrap",
+      "minutes": 7
+    },
+    "items": [
+      "5 Pull-Ups",
+      "8 Medicine Ball Slams",
+      "10 Walking Lunge steps"
+    ],
+    "scaling": "Band pull-ups or Dumbbell Rows"
+  },
+  "note": "Last power week: heaviest bar, fewest reps. Move everything fast and leave fresh. Muscle building starts Jan 18."
+}

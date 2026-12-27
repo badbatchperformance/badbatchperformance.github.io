@@ -1,0 +1,54 @@
+{
+  "date": "2027-01-11",
+  "block": "Strength · Week 3 of 6 (Isometric)",
+  "title": "Lower ME: Trap Bar",
+  "warmup": "Foam roll 2 min, then 2 rounds: Reverse Lunge × 6/side · Hamstring Walkout × 5 · 4 Way Deadbug × 4",
+  "jumps": [
+    [
+      "French Contrast × 4 rounds",
+      "Trap Bar Deadlift 3 · 3-sec pause @ RPE 8 → Broad Jump 4 → Trap Bar Jump 4 → Pogo Hops 10",
+      "Isometric wk 1: 3-second dead stop, no bounce, then explode · 10–20 sec between steps, 3:00 between rounds · every jump max intent · pause 2 in off the floor"
+    ],
+    [
+      "Lateral Bounds",
+      "3 × 7/side",
+      "Stick each landing 1 sec"
+    ],
+    [
+      "Pogo Hops",
+      "2 × 26",
+      "Quick off the floor"
+    ]
+  ],
+  "strength": [
+    [
+      "Nordic Hamstring Curl",
+      "3 × 5",
+      "Slow lowering · band assist OK"
+    ],
+    [
+      "Loaded Hip Airplane",
+      "3 × 5/side",
+      "Slow, hold a rack for balance"
+    ],
+    [
+      "Palof Rotation",
+      "3 × 10/side",
+      "Ribs down"
+    ]
+  ],
+  "cond": {
+    "format": "EMOM 10",
+    "subtitle": "5 rounds",
+    "timer": {
+      "type": "emom",
+      "minutes": 10
+    },
+    "items": [
+      "Min 1: 20 yd Sled Push, heavier",
+      "Min 2: 10 KB Swings"
+    ],
+    "scaling": "Sled taken? 20-yd shuttle sprint"
+  },
+  "note": "Isometric wk 1: the slow lowering is done. Stop dead for 3 seconds, stay tight, then drive."
+}

@@ -1,0 +1,60 @@
+{
+  "date": "2027-01-14",
+  "block": "Strength · Week 3 of 6 (Isometric)",
+  "title": "Upper DE: Push Press + Rotation",
+  "warmup": "Foam roll 2 min, then 2 rounds: Lateral Lunge × 6/side · Eccentric Push-Up with Extension × 5 · Bird Dog × 6/side",
+  "jumps": [
+    [
+      "MB Pitcher Throw",
+      "4 × 5/side",
+      "Max intent into a wall"
+    ],
+    [
+      "Lateral Pogo Hops",
+      "4 × 23",
+      "Side to side over a line"
+    ],
+    [
+      "Vertical Jump",
+      "4 × 5",
+      "Max height, land soft"
+    ],
+    [
+      "Jump Squats",
+      "2 × 6",
+      "Bodyweight, max height"
+    ]
+  ],
+  "strength": [
+    [
+      "DB Push Press",
+      "9 × 2 @ RPE 7.5, max speed",
+      "Heavier DBs than last week, fewer reps · rest 1:00 · racks are Build's"
+    ],
+    [
+      "Dumbbell Rows",
+      "3 × 8/side",
+      "3-sec hold at the hip"
+    ],
+    [
+      "Waiter's Walk",
+      "3 × 30 yd/side",
+      "Lock the elbow, ribs down"
+    ]
+  ],
+  "cond": {
+    "format": "EMOM 12",
+    "subtitle": "4 rounds",
+    "timer": {
+      "type": "emom",
+      "minutes": 12
+    },
+    "items": [
+      "Min 1: 5 Pull-Ups",
+      "Min 2: 8 Medicine Ball Slams",
+      "Min 3: 12 KB Swings"
+    ],
+    "scaling": "Band pull-ups or Dumbbell Rows"
+  },
+  "note": "Lighter jump day. Push press is speed work: if a rep slows down, go lighter."
+}

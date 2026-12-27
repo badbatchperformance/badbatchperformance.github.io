@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-22",
+  "block": "Strength · Week 4 of 6 (Isometric)",
+  "title": "Lower ME: Box Squat",
+  "warmup": "Foam roll 2 min, then 2 rounds: Goblet Squat w/ Heartbeat × 8 · Inchworm Push-Up × 6 · CL Dead Bug × 6/side",
+  "jumps": [
+    [
+      "French Contrast × 4 rounds",
+      "Box Squat 3 · 3-sec pause @ RPE 8.5 → Hurdle Hops 5 → Trap Bar Jump 5 → Pogo Hops 10",
+      "Isometric wk 2: 3-second dead stop, heavier than last week, no bounce, then explode · 10–20 sec between steps, 3:00 between rounds · every jump max intent · Use the safety bar · parallel box, pause on it, no rocking · no hurdles? Tuck jumps"
+    ],
+    [
+      "Lateral Bounds",
+      "3 × 7/side",
+      "Stick each landing 1 sec"
+    ],
+    [
+      "Single-Leg Hop",
+      "3 × 6/side",
+      "Small hops, stable knee"
+    ]
+  ],
+  "strength": [
+    [
+      "Hip Thrust",
+      "3 × 6 · 3-sec hold, heavier",
+      "Shoulders on the bench"
+    ],
+    [
+      "Copenhagen Plank",
+      "3 × 30 sec/side",
+      "Short lever (knee) to scale"
+    ],
+    [
+      "Calf Raises / Cool Guy Leans",
+      "3 × 12 · 3-sec hold up top",
+      "Lower slowly"
+    ]
+  ],
+  "cond": {
+    "format": "9 × :20 / 1:10",
+    "subtitle": "Hard :20",
+    "timer": {
+      "type": "interval",
+      "work": 20,
+      "rest": 70,
+      "rounds": 9
+    },
+    "items": [
+      "Assault bike or Treadmill Sprint"
+    ],
+    "scaling": "Machines taken? 40-yd sprint"
+  },
+  "note": "Isometric wk 2: same 3-second pause, heavier bar. New main-lift variation today: log it."
+}

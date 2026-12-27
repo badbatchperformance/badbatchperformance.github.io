@@ -1,0 +1,60 @@
+{
+  "date": "2027-01-18",
+  "block": "Hypertrophy · Week 1 of 6",
+  "title": "Lower: Back Squat",
+  "warmup": "Foam roll 2 min, then 2 rounds: Goblet Squat w/ Heartbeat × 8 · Inchworm Push-Up × 6 · CL Dead Bug × 6/side",
+  "jumps": [
+    [
+      "Pogo Hops",
+      "3 × 20",
+      "Quick off the floor"
+    ],
+    [
+      "Box Jump",
+      "4 × 5",
+      "Step down, reset every rep"
+    ],
+    [
+      "Trap Bar Jump",
+      "3 × 4",
+      "Light bar, max height"
+    ]
+  ],
+  "strength": [
+    [
+      "Back Squat",
+      "3 × 10 @ RPE 7",
+      "Use the safety bar · 3-sec lower · rest 2:30"
+    ],
+    [
+      "Dumbbell Reverse Lunge",
+      "3 × 10/leg @ RPE 7",
+      "Hit every rep? Add weight next week"
+    ],
+    [
+      "Nordic Hamstring Curl",
+      "3 × 5",
+      "Slow lowering · band assist OK"
+    ],
+    [
+      "Pissing Dog",
+      "2 × 12/side",
+      "Slow, no hip rotation"
+    ]
+  ],
+  "cond": {
+    "format": "AMRAP 8",
+    "subtitle": "Steady pace",
+    "timer": {
+      "type": "amrap",
+      "minutes": 8
+    },
+    "items": [
+      "10 KB Goblet Squats",
+      "10/8 cal Assault bike",
+      "8 Inchworm Push-Ups"
+    ],
+    "scaling": "Bike taken? 150m run"
+  },
+  "note": "Muscle block, wk 1: 3-second lowering, 3 good reps left in the tank. Write down every weight, because it climbs from here."
+}

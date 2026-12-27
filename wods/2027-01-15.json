@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-15",
+  "block": "Power · Week 3 of 3",
+  "title": "Full Body Power",
+  "warmup": "Foam roll 2 min, then 2 rounds: Walking Lunge × 6/side · Inchworm Shoulder Tap × 5 · Bird Dog × 6/side",
+  "jumps": [
+    [
+      "French Contrast × 4 rounds",
+      "Goblet Squat 2 (heavy, RPE 8, fast) → Lateral Bounds 3/side → DB Jump Squat 5 → Pogo Hops 10",
+      "Rest 10–20 sec between steps, 3:00 between rounds"
+    ],
+    [
+      "Ankle Spring Series",
+      "3 × 18",
+      "Stiff ankles, fast feet"
+    ]
+  ],
+  "strength": [
+    [
+      "DB Push Press",
+      "5 × 2 @ RPE 8.5 + 5 MB Chest Pass",
+      "Contrast: press fast, then throw · rest 2:00"
+    ],
+    [
+      "MB Pitcher Throw",
+      "3 × 4/side",
+      "Max intent into a wall"
+    ],
+    [
+      "Palof Rotation",
+      "2 × 12/side",
+      "Ribs down"
+    ]
+  ],
+  "cond": {
+    "format": "EMOM 9",
+    "subtitle": "3 rounds · fast reps",
+    "timer": {
+      "type": "emom",
+      "minutes": 9
+    },
+    "items": [
+      "Min 1: 10 KB Swings",
+      "Min 2: 6 Medicine Ball Slams",
+      "Min 3: 10/8 cal Assault bike"
+    ],
+    "scaling": "Bike taken? 150m run · lighter bell"
+  },
+  "note": "Last power week: heaviest bar, fewest reps. Move everything fast and leave fresh. Muscle building starts Jan 18."
+}

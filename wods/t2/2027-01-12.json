@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-12",
+  "block": "Strength · Week 3 of 6 (Isometric)",
+  "title": "Upper ME: Incline DB Bench",
+  "warmup": "Foam roll 2 min, then 2 rounds: Lateral Lunge × 6/side · Eccentric Push-Up with Extension × 5 · Bird Dog × 6/side",
+  "jumps": [
+    [
+      "French Contrast × 4 rounds",
+      "Incline DB Bench Press 4 · 3-sec pause @ RPE 8 → Plyometric Push-Up 4 → Med Ball Chest Pass 5 → Medicine Ball Slams 5",
+      "Isometric wk 1: pause at the chest, then press fast · racks are Build's today"
+    ],
+    [
+      "Pogo Hops",
+      "4 × 28",
+      "Quick off the floor"
+    ],
+    [
+      "Ankle Spring Series",
+      "3 × 13",
+      "Stiff ankles"
+    ]
+  ],
+  "strength": [
+    [
+      "Pull-Up",
+      "4 × 3 · 3-sec hold chin over bar",
+      "Add weight if you can · band to scale · rest 2:00"
+    ],
+    [
+      "Cable Row with Extension",
+      "3 × 8/side",
+      "Cable taken? Dumbbell Rows"
+    ],
+    [
+      "Face Pull",
+      "3 × 12",
+      "Cable taken? Band face pull"
+    ]
+  ],
+  "cond": {
+    "format": "AMRAP 10",
+    "subtitle": "Smooth",
+    "timer": {
+      "type": "amrap",
+      "minutes": 10
+    },
+    "items": [
+      "8 Inchworm Push-Ups",
+      "12 KB Swings",
+      "12/9 cal Assault bike"
+    ],
+    "scaling": "Bike taken? 150m run"
+  },
+  "note": "Isometric wk 1: the slow lowering is done. Stop dead for 3 seconds, stay tight, then drive."
+}

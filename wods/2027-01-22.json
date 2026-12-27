@@ -1,0 +1,69 @@
+{
+  "date": "2027-01-22",
+  "block": "Hypertrophy · Week 1 of 6",
+  "title": "Full Body: Single Leg + Press",
+  "warmup": "Foam roll 2 min, then 2 rounds: Walking Lunge × 6/side · Inchworm Shoulder Tap × 5 · Bird Dog × 6/side",
+  "jumps": [
+    [
+      "Ankle Spring Series",
+      "3 × 16",
+      "Stiff ankles, fast feet"
+    ],
+    [
+      "Box Drop to Stick",
+      "2 × 5",
+      "Drop, stick, freeze 2 sec"
+    ],
+    [
+      "Lateral Bounds",
+      "3 × 4/side",
+      "Stick each landing 1 sec"
+    ],
+    [
+      "Med Ball Chest Pass",
+      "3 × 6",
+      "Max intent into a wall"
+    ]
+  ],
+  "strength": [
+    [
+      "Rear Foot Elevated Split Squat",
+      "3 × 10/side @ RPE 7",
+      "3-sec lower · rest 1:30"
+    ],
+    [
+      "DB Bench Press",
+      "3 × 12 @ RPE 7",
+      "On the floor if benches are taken"
+    ],
+    [
+      "Elevated Bird Dog Row",
+      "3 × 10/side",
+      "Flat back, pull to the hip"
+    ],
+    [
+      "Calf Raises / Cool Guy Leans",
+      "3 × 12",
+      "Pause at the top"
+    ],
+    [
+      "KB Side Plank Corkscrew",
+      "2 × 8/side",
+      "Slow"
+    ]
+  ],
+  "cond": {
+    "format": "EMOM 10",
+    "subtitle": "5 rounds",
+    "timer": {
+      "type": "emom",
+      "minutes": 10
+    },
+    "items": [
+      "Min 1: 12 KB Swings",
+      "Min 2: 40 yd Farmer's Carry"
+    ],
+    "scaling": "Lighter bells"
+  },
+  "note": "Muscle block, wk 1: 3-second lowering, 3 good reps left in the tank. Write down every weight, because it climbs from here."
+}

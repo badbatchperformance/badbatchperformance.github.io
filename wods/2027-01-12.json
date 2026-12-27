@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-12",
+  "block": "Power · Week 3 of 3",
+  "title": "Upper Power: Bench",
+  "warmup": "Foam roll 2 min, then 2 rounds: Lateral Lunge × 6/side · Push-Up to T × 5/side · Bird Dog × 6/side",
+  "jumps": [
+    [
+      "French Contrast × 4 rounds",
+      "Barbell Bench Press 1 @ RPE 7.5, fast → Plyometric Push-Up 4 → Med Ball Chest Pass 5 → Medicine Ball Slams 5",
+      "Power wk 3: one heavy fast rep, then jump · 10–20 sec between steps, 3:00 between rounds · use a spotter or the safeties"
+    ],
+    [
+      "Pogo Hops",
+      "4 × 24",
+      "Quick off the floor"
+    ],
+    [
+      "Lateral Pogo Hops",
+      "2 × 20",
+      "Side to side over a line"
+    ]
+  ],
+  "strength": [
+    [
+      "Explosive Pull-Up",
+      "5 × 2, fast up",
+      "Add a light DB if every rep is fast · band to scale"
+    ],
+    [
+      "Cable Row with Extension",
+      "2 × 6/side, heavier",
+      "Cable taken? Dumbbell Rows"
+    ],
+    [
+      "Face Pull",
+      "2 × 12",
+      "Cable taken? Band face pull"
+    ]
+  ],
+  "cond": {
+    "format": "6 × :15 / 1:45",
+    "subtitle": "All-out :15, full rest",
+    "timer": {
+      "type": "interval",
+      "work": 15,
+      "rest": 105,
+      "rounds": 6
+    },
+    "items": [
+      "Assault bike or Treadmill Sprint"
+    ],
+    "scaling": "Machines taken? 30-yd sprint"
+  },
+  "note": "Last power week: heaviest bar, fewest reps. Move everything fast and leave fresh. Muscle building starts Jan 18."
+}

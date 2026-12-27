@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-19",
+  "block": "Strength · Week 4 of 6 (Isometric)",
+  "title": "Upper ME: DB Floor Press",
+  "warmup": "Foam roll 2 min, then 2 rounds: Lateral Lunge × 6/side · Eccentric Push-Up with Extension × 5 · Bird Dog × 6/side",
+  "jumps": [
+    [
+      "French Contrast × 4 rounds",
+      "DB Floor Press 3 · 3-sec pause @ RPE 8.5 → Plyometric Push-Up 5 → Med Ball Chest Pass 5 → Medicine Ball Slams 5",
+      "Isometric wk 2: elbows dead on the floor 3 sec, then press fast · racks are Build's today"
+    ],
+    [
+      "Pogo Hops",
+      "4 × 29",
+      "Quick off the floor"
+    ],
+    [
+      "Ankle Spring Series",
+      "3 × 14",
+      "Stiff ankles"
+    ]
+  ],
+  "strength": [
+    [
+      "Pull-Up",
+      "4 × 3 · 4-sec hold chin over bar",
+      "Add weight if you can · band to scale · rest 2:00"
+    ],
+    [
+      "Cable Row with Extension",
+      "3 × 10/side",
+      "Cable taken? Dumbbell Rows"
+    ],
+    [
+      "Face Pull",
+      "3 × 15",
+      "Cable taken? Band face pull"
+    ]
+  ],
+  "cond": {
+    "format": "AMRAP 11",
+    "subtitle": "Smooth",
+    "timer": {
+      "type": "amrap",
+      "minutes": 11
+    },
+    "items": [
+      "8 Inchworm Push-Ups",
+      "12 KB Swings",
+      "12/9 cal Assault bike"
+    ],
+    "scaling": "Bike taken? 150m run"
+  },
+  "note": "Isometric wk 2: same 3-second pause, heavier bar. New main-lift variation today: log it."
+}

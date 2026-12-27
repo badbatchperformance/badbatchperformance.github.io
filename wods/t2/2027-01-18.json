@@ -1,0 +1,54 @@
+{
+  "date": "2027-01-18",
+  "block": "Strength · Week 4 of 6 (Isometric)",
+  "title": "Lower ME: Deficit Trap Bar",
+  "warmup": "Foam roll 2 min, then 2 rounds: Reverse Lunge × 6/side · Hamstring Walkout × 5 · 4 Way Deadbug × 4",
+  "jumps": [
+    [
+      "French Contrast × 4 rounds",
+      "Deficit Trap Bar Deadlift 3 · 3-sec pause @ RPE 8.5 → Broad Jump 5 → Trap Bar Jump 5 → Pogo Hops 10",
+      "Isometric wk 2: 3-second dead stop, heavier than last week, no bounce, then explode · 10–20 sec between steps, 3:00 between rounds · every jump max intent · pause 2 in off the floor · stand on a 2-in plate"
+    ],
+    [
+      "Lateral Bounds",
+      "3 × 8/side",
+      "Stick each landing 1 sec"
+    ],
+    [
+      "Pogo Hops",
+      "2 × 22",
+      "Quick off the floor"
+    ]
+  ],
+  "strength": [
+    [
+      "Nordic Hamstring Curl",
+      "3 × 6",
+      "Slow lowering · band assist OK"
+    ],
+    [
+      "Loaded Hip Airplane",
+      "3 × 6/side",
+      "Slow, hold a rack for balance"
+    ],
+    [
+      "Palof Rotation",
+      "3 × 12/side",
+      "Ribs down"
+    ]
+  ],
+  "cond": {
+    "format": "EMOM 12",
+    "subtitle": "6 rounds",
+    "timer": {
+      "type": "emom",
+      "minutes": 12
+    },
+    "items": [
+      "Min 1: 20 yd Sled Push, heavier",
+      "Min 2: 10 KB Swings"
+    ],
+    "scaling": "Sled taken? 20-yd shuttle sprint"
+  },
+  "note": "Isometric wk 2: same 3-second pause, heavier bar. New main-lift variation today: log it."
+}

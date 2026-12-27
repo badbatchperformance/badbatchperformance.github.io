@@ -1,0 +1,60 @@
+{
+  "date": "2027-01-19",
+  "block": "Hypertrophy · Week 1 of 6",
+  "title": "Upper Push: Bench",
+  "warmup": "Foam roll 2 min, then 2 rounds: Lateral Lunge × 6/side · Push-Up to T × 5/side · Bird Dog × 6/side",
+  "jumps": [
+    [
+      "Pogo Hops",
+      "3 × 22",
+      "Quick off the floor"
+    ],
+    [
+      "Ankle Spring Series",
+      "2 × 12",
+      "Stiff ankles, fast feet"
+    ],
+    [
+      "Plyometric Push-Up",
+      "3 × 5",
+      "Hands leave the floor · knees to scale"
+    ]
+  ],
+  "strength": [
+    [
+      "Barbell Bench Press",
+      "3 × 10 @ RPE 7",
+      "3-sec lower, touch the chest · rest 2:30"
+    ],
+    [
+      "Dumbbell Rows",
+      "3 × 12/side @ RPE 7",
+      "Hit every rep? Add weight next week"
+    ],
+    [
+      "Seated DB Shoulder Press",
+      "3 × 10 @ RPE 7",
+      "Ribs down"
+    ],
+    [
+      "DB Tricep Extension + Prone YTW",
+      "2 × 12 + 8",
+      "Superset, rest 1:00"
+    ]
+  ],
+  "cond": {
+    "format": "EMOM 9",
+    "subtitle": "3 rounds",
+    "timer": {
+      "type": "emom",
+      "minutes": 9
+    },
+    "items": [
+      "Min 1: 10 DB Push Press",
+      "Min 2: 15 KB Swings",
+      "Min 3: 10/8 cal Assault bike"
+    ],
+    "scaling": "Bike taken? 150m run · lighter DBs"
+  },
+  "note": "Muscle block, wk 1: 3-second lowering, 3 good reps left in the tank. Write down every weight, because it climbs from here."
+}

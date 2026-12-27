@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-13",
+  "block": "Power · Week 3 of 3",
+  "title": "Lower Power: Hinge",
+  "warmup": "Foam roll 2 min, then 2 rounds: Reverse Lunge × 6/side · Hamstring Walkout × 5 · 4 Way Deadbug × 4",
+  "jumps": [
+    [
+      "French Contrast × 4 rounds",
+      "Trap Bar Deadlift 1 @ RPE 7.5, fast → Broad Jump 5 → Trap Bar Jump 5 → Pogo Hops 10",
+      "Power wk 3: one heavy fast rep, then jump · 10–20 sec between steps, 3:00 between rounds · trap bar jump 20–30% of your deadlift"
+    ],
+    [
+      "Single-Leg Hop",
+      "3 × 5/side",
+      "Small hops, stable knee"
+    ],
+    [
+      "Box Drop to Stick",
+      "3 × 4",
+      "Drop, stick, freeze 2 sec"
+    ]
+  ],
+  "strength": [
+    [
+      "Heavy KB Swings",
+      "4 × 5",
+      "Heaviest bell of the block · snap the hips"
+    ],
+    [
+      "Single-Leg RDL",
+      "2 × 5/side, heavier",
+      "Hold a rack if you need balance"
+    ],
+    [
+      "Farmer's Carry",
+      "2 × 40 yd, heavier",
+      "Tall, ribs down"
+    ]
+  ],
+  "cond": {
+    "format": "8 × :10 / :50",
+    "subtitle": "Short sprints, full rest",
+    "timer": {
+      "type": "interval",
+      "work": 10,
+      "rest": 50,
+      "rounds": 8
+    },
+    "items": [
+      "Treadmill Sprint or 20-yd shuttle"
+    ],
+    "scaling": "Treadmill taken? Shuttle sprint"
+  },
+  "note": "Last power week: heaviest bar, fewest reps. Move everything fast and leave fresh. Muscle building starts Jan 18."
+}
