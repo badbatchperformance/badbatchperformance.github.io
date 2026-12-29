@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Travel Training | Bad Batch Performance</title>
+<link rel="icon" href="../assets/eagle.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0b0b0b; --panel:#161616; --line:#2e2e2e; --text:#f5f5f5; --muted:#b0b0b0; --red:#ed1c24; }
+  * { box-sizing:border-box; margin:0; }
+  body { background:var(--bg); color:var(--text); font:16px/1.5 Inter,system-ui,sans-serif; padding:20px 16px 60px; }
+  main { max-width:640px; margin:0 auto; }
+  h1,h2,h3,.d { font-family:Oswald,Impact,sans-serif; text-transform:uppercase; letter-spacing:.02em; line-height:1.15; }
+  .logo { height:52px; display:block; margin-bottom:18px; }
+  h1 { font-size:38px; }
+  .sub { color:var(--muted); margin:4px 0 12px; }
+  button { font:inherit; color:inherit; background:none; border:0; cursor:pointer; }
+  :focus-visible { outline:3px solid #fff; outline-offset:2px; }
+  .seg { display:flex; gap:8px; margin-top:12px; }
+  .seg button { flex:1; min-height:50px; padding:6px; border:1px solid var(--line); border-radius:8px; background:var(--panel); font-family:Oswald,sans-serif; font-size:19px; text-transform:uppercase; }
+  .seg button[aria-pressed=true] { background:var(--red); border-color:var(--red); }
+  details { border:1px solid var(--line); border-radius:8px; margin-top:16px; padding:12px 14px; }
+  summary { cursor:pointer; font-weight:600; }
+  dt { font-weight:600; margin-top:12px; } dd { margin:0; color:var(--muted); }
+  .head { display:flex; justify-content:space-between; align-items:baseline; gap:12px; flex-wrap:wrap; margin:28px 0 4px; }
+  .head h2 { font-size:28px; } .head span { color:var(--muted); }
+  progress { width:100%; height:6px; accent-color:var(--red); display:block; }
+  h3 { font-size:18px; margin:26px 0 8px; } h3 b { color:var(--red); margin-right:8px; }
+  .ex { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:12px; margin-bottom:8px; }
+  .row { display:grid; grid-template-columns:58px 1fr 44px; gap:12px; align-items:start; }
+  .thumb { position:relative; width:58px; height:103px; border-radius:6px; overflow:hidden; background:#000; padding:0; }
+  .thumb img { width:100%; height:100%; object-fit:cover; display:block; opacity:.8; }
+  .thumb::after { content:""; position:absolute; left:50%; top:50%; transform:translate(-40%,-50%); border:12px solid transparent; border-left:19px solid #fff; border-right:0; }
+  .nm { font-weight:600; font-size:17px; } .rx { font-family:Oswald,sans-serif; font-size:20px; }
+  .tag { display:inline-block; background:var(--red); border-radius:4px; padding:1px 7px; font:700 13px/1.5 Oswald,sans-serif; text-transform:uppercase; }
+  .nt { color:var(--muted); font-size:15px; }
+  .ck { width:44px; height:44px; appearance:none; border:2px solid #777; border-radius:8px; cursor:pointer; position:relative; }
+  .ck:checked { background:var(--red); border-color:var(--red); }
+  .ck:checked::after { content:""; position:absolute; left:14px; top:6px; width:11px; height:20px; border:solid #fff; border-width:0 4px 4px 0; transform:rotate(42deg); }
+  .wt { display:flex; align-items:center; gap:8px; margin-top:10px; color:var(--muted); font-size:15px; }
+  .wt input { flex:1; min-width:0; font:inherit; color:var(--text); background:#0b0b0b; border:1px solid var(--line); border-radius:6px; padding:8px 10px; }
+  .vid { margin:12px auto 0; max-width:300px; aspect-ratio:9/16; } .vid iframe { width:100%; height:100%; border:0; border-radius:6px; }
+  .link { text-decoration:underline; padding:10px 0; }
+  .msg { padding:40px 0; }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="../assets/logo.svg" alt="Bad Batch Performance">
+  <div id="app"><p class="msg">Loading…</p></div>
+</main>
+<script>
+const app = document.getElementById('app');
+const b64 = s => Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')), c => c.charCodeAt(0));
+const el = (t, p = {}, ...kids) => { const e = Object.assign(document.createElement(t), p); e.append(...kids.filter(k => k != null)); return e; };
+const store = { get(k){ try { return localStorage.getItem(k); } catch { return null; } }, set(k,v){ try { localStorage.setItem(k,v); } catch {} } };
+let P, id, who, day;
+
+async function start() {
+  const h = new URLSearchParams(location.hash.slice(1)); id = h.get('p');
+  try {
+    if (!/^[a-f0-9]{10}$/.test(id || '')) throw 0;
+    const enc = await (await fetch(id + '.enc.json', { cache:'no-cache' })).json();
+    const key = await crypto.subtle.importKey('raw', b64(h.get('k')), 'AES-GCM', false, ['decrypt']);
+    P = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name:'AES-GCM', iv:b64(enc.iv) }, key, b64(enc.ct))));
+  } catch { app.replaceChildren(el('p', { className:'msg', textContent:'This page needs the full link. Open it from the text Coach Wes sent you.' })); return; }
+  who = Math.min(+(store.get(id + '.who') || 0), P.athletes.length - 1); day = Math.min(+(store.get(id + '.day') || 0), P.days.length - 1);
+  render();
+}
+function player(name, box) {
+  if (box.firstChild) { box.replaceChildren(); box.className = ''; return; }
+  document.querySelectorAll('.vid').forEach(v => { v.replaceChildren(); v.className = ''; });
+  box.className = 'vid';
+  box.append(el('iframe', { src:`https://www.youtube-nocookie.com/embed/${P.videos[name]}?autoplay=1&playsinline=1&rel=0`, title:name + ' demo', allow:'autoplay; fullscreen; encrypted-media', allowFullscreen:true }));
+}
+function seg(labels, cur, label, pick) {
+  const g = el('div', { className:'seg' }); g.setAttribute('role','group'); g.setAttribute('aria-label', label);
+  labels.forEach((l, i) => { const b = el('button', { type:'button', textContent:l, onclick:() => pick(i) }); b.setAttribute('aria-pressed', i === cur); g.append(b); });
+  return g;
+}
+function render() {
+  const D = P.days[day], pre = `${id}.${who}.${day}.`;
+  const total = D.blocks.reduce((n, b) => n + b.items.length, 0);
+  const bar = el('progress', { max:total }), count = el('span');
+  bar.setAttribute('aria-label', 'Exercises done');
+  const tally = () => { const n = app.querySelectorAll('.ck:checked').length; bar.value = n; count.textContent = n === total ? 'All done. Nice work.' : `${n} of ${total} done`; };
+  const kneeBox = el('div');
+  const rules = el('dl', {}, ...P.rules.flatMap(([t, d]) => [el('dt', { textContent:t }), el('dd', { textContent:d })]));
+  const out = [
+    el('h1', { textContent:P.title }), el('p', { className:'sub', textContent:P.sub }), el('p', { textContent:P.intro }),
+    seg(P.athletes, who, 'Athlete', i => { who = i; store.set(id + '.who', i); render(); }),
+    seg(P.days.map(d => d.name), day, 'Day', i => { day = i; store.set(id + '.day', i); render(); }),
+    el('details', { open:!store.get(id + '.read'), ontoggle(e) { if (!e.target.open) store.set(id + '.read', 1); } }, el('summary', { textContent:'Read this first' }), rules,
+      P.kneeVideo ? el('button', { type:'button', className:'link', textContent:`Watch ${P.kneeVideo}`, onclick:() => player(P.kneeVideo, kneeBox) }) : null, kneeBox),
+    el('div', { className:'head' }, el('h2', { textContent:D.focus }), el('span', { textContent:D.time })), bar, count];
+  for (const b of D.blocks) {
+    out.push(el('h3', {}, el('b', { textContent:b.label }), b.name));
+    b.items.forEach(([name, rx, note, tag], i) => {
+      const k = pre + b.label + i, box = el('div');
+      const th = el('button', { type:'button', className:'thumb', onclick:() => player(name, box) }, el('img', { src:`https://i.ytimg.com/vi/${P.videos[name]}/hqdefault.jpg`, alt:'', loading:'lazy' }));
+      th.setAttribute('aria-label', 'Play ' + name + ' demo');
+      const ck = el('input', { type:'checkbox', className:'ck', checked:store.get(k) === '1', onchange(e) { store.set(k, e.target.checked ? '1' : ''); tally(); } });
+      ck.setAttribute('aria-label', name + ' done');
+      const wt = /RPE|Carry|Calf|Skull|Cable|Face Pull|Palof/.test(name + rx) ? el('label', { className:'wt' }, 'Weight used', el('input', { type:'text', value:store.get(k + 'w') || '', oninput(e) { store.set(k + 'w', e.target.value); } })) : null;
+      out.push(el('div', { className:'ex' }, el('div', { className:'row' }, th,
+        el('div', {}, el('div', { className:'nm', textContent:name.replace(/^CS DB/, 'Chest-Supported DB').replace(/^TK /, 'Tall-Kneeling ').replace(/^DB /, 'Dumbbell ') }), el('div', { className:'rx', textContent:rx }), tag ? el('span', { className:'tag', textContent:tag }) : null, el('div', { className:'nt', textContent:note })), ck), wt, box));
+    });
+  }
+  app.replaceChildren(...out); tally();
+}
+addEventListener('hashchange', start); start();
+</script>
+</body>
+</html>
